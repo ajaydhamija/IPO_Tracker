@@ -3,39 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IPO Scorecard — Indian mainboard IPOs</title>
-<meta name="description" content="Live scores for upcoming Indian mainboard IPOs, and a backtest of the scoring rules on 2026 listings.">
+<title>IPO Scorecard — Indian Mainboard & SME IPOs</title>
+<meta name="description" content="Live scores for upcoming Indian mainboard and SME IPOs, with backtests of the scoring rules on 2026 listings.">
 <style>
   :root{
     --bg:#f6f4ef; --panel:#ffffff; --ink:#1d2321; --muted:#5f6b66; --line:#e3dfd6;
-    --accent:#0f6e56; --high:#0f6e56; --good:#3b8f5a; --weak:#b7791f; --ko:#b23a3a; --none:#8a8f8c;
-    --high-bg:#e3f2ec; --good-bg:#eaf5ec; --weak-bg:#fbf1df; --ko-bg:#f8e5e3; --none-bg:#efefec;
-    --radius:14px; --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    --accent:#0f6e56; --high:#0f6e56; --good:#3b8f5a; --weak:#b7791f; --ko:#b23a3a; --none:#8a8f8c; --med:#2f6fa8;
+    --high-bg:#e3f2ec; --good-bg:#eaf5ec; --weak-bg:#fbf1df; --ko-bg:#f8e5e3; --none-bg:#efefec; --med-bg:#e4eef8;
+    --radius:14px;
   }
   @media (prefers-color-scheme: dark){
     :root{ --bg:#111614; --panel:#1a201e; --ink:#e8ece9; --muted:#9aa6a0; --line:#2b3330;
-      --high-bg:#173a2f; --good-bg:#1c3624; --weak-bg:#3a2f17; --ko-bg:#3b1f1e; --none-bg:#262b29;
-      --high:#5cc8a3; --good:#7bcf92; --weak:#e6b35c; --ko:#ee8a83; --accent:#5cc8a3; }
+      --high-bg:#173a2f; --good-bg:#1c3624; --weak-bg:#3a2f17; --ko-bg:#3b1f1e; --none-bg:#262b29; --med-bg:#1a2c3d;
+      --high:#5cc8a3; --good:#7bcf92; --weak:#e6b35c; --ko:#ee8a83; --accent:#5cc8a3; --med:#7fb3e6; }
   }
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
   .wrap{max-width:1080px;margin:0 auto;padding:20px 16px 60px}
-  header{padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+  header{padding:8px 0 14px}
   .eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
   h1{font-size:clamp(24px,5vw,34px);line-height:1.15;margin:6px 0 8px;letter-spacing:-.01em}
-  h2{font-size:20px;margin:34px 0 4px}
-  .sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+  h2{font-size:20px;margin:30px 0 4px}
+  .sub{color:var(--muted);margin:0 0 14px;max-width:72ch}
   .updated{font-size:13px;color:var(--muted)}
-  nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-  nav a{font-size:13px;color:var(--accent);text-decoration:none;border:1px solid var(--line);padding:5px 11px;border-radius:999px;background:var(--panel)}
+  .tabs{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:6px;padding:10px 0;border-bottom:1px solid var(--line);margin-bottom:8px}
+  .tab{flex:0 0 auto;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:8px 16px;border-radius:999px;font:600 14px/1 inherit;cursor:pointer}
+  .tab[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .tab small{font-weight:500;opacity:.7;margin-left:4px}
+  nav.jump{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0}
+  nav.jump a{font-size:13px;color:var(--accent);text-decoration:none;border:1px solid var(--line);padding:5px 11px;border-radius:999px;background:var(--panel)}
   .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
   .tile{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
   .tile .k{font-size:12px;font-weight:700;letter-spacing:.04em}
   .tile .v{font-size:28px;font-weight:700;font-variant-numeric:tabular-nums;margin-top:2px}
   .tile .d{font-size:12.5px;color:var(--muted)}
+  .tile p{margin:4px 0 0;font-size:13px;color:var(--muted)}
   .badge{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;letter-spacing:.02em;white-space:nowrap}
   .s-HIGH{color:var(--high);background:var(--high-bg)} .s-GOOD{color:var(--good);background:var(--good-bg)}
-  .s-WEAK{color:var(--weak);background:var(--weak-bg)} .s-Knock-out{color:var(--ko);background:var(--ko-bg)}
+  .s-MEDIUM{color:var(--med);background:var(--med-bg)}
+  .s-WEAK{color:var(--weak);background:var(--weak-bg)} .s-Knock-out,.s-AVOID{color:var(--ko);background:var(--ko-bg)}
   .s-none{color:var(--none);background:var(--none-bg)}
   .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
   .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 15px;display:flex;flex-direction:column;gap:8px}
@@ -49,9 +55,9 @@
   .nums b{display:block;font-size:15px}
   .nums span{font-size:11px;color:var(--muted)}
   .notes{font-size:13px;color:var(--muted);margin:0}
-  .chartbox{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px;margin-top:12px}
-  .charts{display:grid;grid-template-columns:1fr;gap:12px}
+  .charts{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}
   @media(min-width:820px){.charts{grid-template-columns:1fr 1.25fr}}
+  .chartbox{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
   .chartbox h4{margin:0 0 2px;font-size:14px} .chartbox p{margin:0 0 8px;font-size:12.5px;color:var(--muted)}
   svg text{fill:var(--muted);font-size:11px}
   .legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
@@ -70,152 +76,177 @@
   .pos{color:var(--high)} .neg{color:var(--ko)}
   .count{font-size:12.5px;color:var(--muted)}
   .method{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
-  .method .tile p{margin:4px 0 0;font-size:13px;color:var(--muted)}
   footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
-  footer a{color:var(--accent)}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <div class="eyebrow">Indian mainboard IPOs</div>
+    <div class="eyebrow">Indian IPOs · Mainboard & SME</div>
     <h1>IPO Scorecard</h1>
-    <p class="sub">Each upcoming IPO is scored out of 100 on financials, valuation, issue quality, demand and market conditions, then checked against a demand signal that was backtested on 110 IPOs listed in 2026.</p>
+    <p class="sub">Each upcoming IPO is scored out of 100 on financials, valuation, issue quality, demand and market conditions, then checked against a demand signal backtested on 2026 listings — separately for mainboard and SME issues.</p>
     <div class="updated" id="updated"></div>
-    <nav><a href="#live">Live tracker</a><a href="#backtest">2026 backtest</a><a href="#method">How it works</a></nav>
   </header>
 
-  <section id="live">
-    <h2>Live tracker</h2>
-    <p class="sub">Scored on closing day once subscription and grey-market data are in. Earlier entries show a first score from the prospectus only.</p>
-    <div class="cards" id="cards"></div>
-  </section>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" data-seg="mainboard" aria-selected="true">Mainboard<small id="n-mainboard"></small></button>
+    <button class="tab" role="tab" data-seg="sme" aria-selected="false">SME<small id="n-sme"></small></button>
+  </div>
+  <nav class="jump"><a href="#live">Live tracker</a><a href="#backtest">2026 backtest</a><a href="#method">How it works</a></nav>
 
-  <section id="backtest">
-    <h2>2026 backtest</h2>
-    <p class="sub">How the listing signal (grey-market premium ≥10% and QIB ≥10x) would have done on 2026 mainboard IPOs. "Listed up" means the listing price was above the issue price; a flat listing counts as a miss.</p>
-    <div class="tiles" id="tiles"></div>
-    <div class="charts">
-      <div class="chartbox"><h4>Average return by signal</h4><p>Listing-day gain and gain from issue price to late Nov 2026.</p><div id="bars"></div>
-        <div class="legend"><span><i style="background:var(--accent)"></i>Listing gain</span><span><i style="background:var(--weak)"></i>Gain to date</span></div></div>
-      <div class="chartbox"><h4>Grey-market premium vs listing gain</h4><p>Each dot is one IPO. The dashed line is a perfect forecast.</p><div id="scatter"></div>
-        <div class="legend" id="slegend"></div></div>
-    </div>
-    <div class="controls" id="chips"></div>
-    <div class="controls"><input type="search" id="q" placeholder="Search IPO name"><span class="count" id="count"></span></div>
-    <div class="tablewrap"><table id="bt"><thead><tr>
-      <th data-k="ipo">IPO</th><th data-k="month">Month</th><th data-k="signal">Signal</th><th data-k="gmp">GMP %</th><th data-k="qib">QIB x</th><th data-k="nii">NII x</th><th data-k="rii">Retail x</th><th data-k="listing_gain">Listing %</th><th data-k="gain_to_date">To date %</th>
-    </tr></thead><tbody></tbody></table></div>
-  </section>
-
-  <section id="method">
-    <h2>How it works</h2>
-    <div class="method">
-      <div class="tile"><div class="k">A · Financials — 30</div><p>Revenue and profit growth, return on capital, margins vs peers, debt, and how much profit turns into cash.</p></div>
-      <div class="tile"><div class="k">B · Valuation — 20</div><p>P/E vs listed peers (the largest single weight), PEG, and EV/EBITDA or P/B.</p></div>
-      <div class="tile"><div class="k">C · Issue quality — 15</div><p>Fresh issue share, use of proceeds, promoter holding, anchor book, lead manager record.</p></div>
-      <div class="tile"><div class="k">D · Demand — 25</div><p>QIB 10, grey-market premium 10, NII 3, retail 2 — reweighted after the backtest.</p></div>
-      <div class="tile"><div class="k">E · Market — 10</div><p>Nifty vs its 50/200-day averages, India VIX, sector momentum.</p></div>
-      <div class="tile"><div class="k">Decision</div><p>Knock-outs (QIB &lt;1x, negative GMP, governance flags) mean skip. Signal met + score 65+ → apply; signal met, lower score → listing gain only; signal not met → apply only at 75+.</p></div>
-    </div>
-  </section>
+  <main id="view"></main>
 
   <footer>
-    Decision support only — not investment advice. Grey-market premium is unofficial and can be wrong. Fundamentals are scored from prospectus coverage; the backtest covers the demand signal only.<br>
-    Data: subscription from mrmoneyfrugal.com; final GMP and listing price from mrmoneyfrugal.com and ipogram.in; gain to date from ipoindiahub.com and trendlyne.com. Live entries updated automatically each weekday afternoon.
+    Decision support only — not investment advice. Grey-market premium is unofficial and can be wrong, especially for SME issues. Fundamentals are scored from prospectus coverage; the backtests cover the demand signal only.<br>
+    Data: mainboard subscription from mrmoneyfrugal.com; final GMP and listing price from mrmoneyfrugal.com and ipogram.in; gain to date from ipoindiahub.com and trendlyne.com. SME listing, subscription and gain to date from trendlyne.com monthly screens (first page of each month); July SME GMP from mrmoneyfrugal.com. Live entries update automatically each weekday afternoon.
   </footer>
 </div>
 
 <script src="data.js"></script>
 <script>
 (function(){
-  const D = window.IPO_DATA || {tracker:[],backtest:[],updated:""};
-  const SIG = ["HIGH","GOOD","WEAK","Knock-out"];
-  const COL = {HIGH:"var(--high)",GOOD:"var(--good)",WEAK:"var(--weak)","Knock-out":"var(--ko)"};
+  const ALL = window.IPO_DATA || {};
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const f1 = v => v == null || v === "" ? "—" : (Math.round(v*10)/10).toLocaleString("en-IN");
   const pct = v => v == null ? "—" : `<span class="${v>0?'pos':v<0?'neg':''}">${v>0?'+':''}${f1(v)}</span>`;
-  const badge = s => `<span class="badge s-${s||'none'}">${esc(s||'Pending')}</span>`;
-  const fmtDate = d => { if(!d) return ""; const t = new Date(d+"T00:00:00"); return isNaN(t) ? esc(d) : t.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}); };
-  document.getElementById("updated").textContent = D.updated ? "Last updated " + D.updated : "";
-
-  // Live tracker
-  const decClass = d => /SKIP|AVOID/i.test(d) ? "dec-skip" : /LISTING/i.test(d) ? "dec-listing" : /APPLY/i.test(d) ? "dec-apply" : "dec-wait";
-  const today = new Date().toISOString().slice(0,10);
-  const up = D.tracker.filter(r => (r.close||"") >= today).sort((a,b) => a.close.localeCompare(b.close));
-  const past = D.tracker.filter(r => (r.close||"") < today).sort((a,b) => (b.close||"").localeCompare(a.close||""));
-  const tr = [...up, ...past];
-  document.getElementById("cards").innerHTML = tr.length ? tr.map(r => `
-    <article class="card">
-      <div class="top"><div><h3>${esc(r.ipo)}</h3><div class="close">Closes ${fmtDate(r.close)}</div></div>${badge(r.signal)}</div>
-      <div class="decision ${decClass(r.decision||"")}">${esc(r.decision)}</div>
-      <div class="nums">
-        <div><b>${f1(r.final)}</b><span>Score</span></div>
-        <div><b>${f1(r.preopen)}</b><span>Pre-open /75</span></div>
-        <div><b>${f1(r.qib)}</b><span>QIB x</span></div>
-        <div><b>${f1(r.gmp)}</b><span>GMP %</span></div>
-      </div>
-      ${r.listing_gain!=null||r.gain_3m!=null ? `<div class="nums"><div><b>${pct(r.listing_gain)}</b><span>Listing %</span></div><div><b>${pct(r.gain_3m)}</b><span>3-month %</span></div></div>` : ""}
-      <p class="notes">${esc(r.notes)}</p>
-    </article>`).join("") : `<p class="sub">No IPOs tracked yet.</p>`;
-
-  // Backtest stats
-  const bt = D.backtest;
+  const badge = s => `<span class="badge s-${(s||'none').split(' ')[0]}">${esc(s||'Pending')}</span>`;
   const avg = a => a.length ? a.reduce((x,y)=>x+y,0)/a.length : 0;
-  const stat = s => { const g = bt.filter(r => r.signal === s); return {n:g.length, up:g.filter(r=>r.listing_gain>0).length, lg:avg(g.map(r=>r.listing_gain)), td:avg(g.map(r=>r.gain_to_date))}; };
-  const st = Object.fromEntries(SIG.map(s => [s, stat(s)]));
-  const ap = bt.filter(r => r.signal==="HIGH"||r.signal==="GOOD");
-  const apUp = ap.filter(r=>r.listing_gain>0).length;
-  document.getElementById("tiles").innerHTML =
-    `<div class="tile"><div class="k" style="color:var(--accent)">APPLY SIGNAL</div><div class="v">${Math.round(100*apUp/ap.length)}%</div><div class="d">${apUp} of ${ap.length} listed up · avg ${f1(avg(ap.map(r=>r.listing_gain)))}%</div></div>` +
-    SIG.map(s => `<div class="tile"><div class="k" style="color:${COL[s]}">${s.toUpperCase()}</div><div class="v">${st[s].n?Math.round(100*st[s].up/st[s].n):0}%</div><div class="d">${st[s].up} of ${st[s].n} listed up · avg ${f1(st[s].lg)}%</div></div>`).join("");
+  const fmtDate = d => { if(!d) return ""; const t = new Date(d+"T00:00:00"); return isNaN(t) ? esc(d) : t.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}); };
+  const decClass = d => /SKIP|AVOID/i.test(d) ? "dec-skip" : /LISTING/i.test(d) ? "dec-listing" : /APPLY/i.test(d) ? "dec-apply" : "dec-wait";
+  document.getElementById("updated").textContent = ALL.updated ? "Last updated " + ALL.updated : "";
 
-  // Bar chart
-  (function(){
-    const W=420,H=220,P={l:34,r:8,t:10,b:28}; const max=Math.max(...SIG.flatMap(s=>[st[s].lg,st[s].td]),10), min=Math.min(...SIG.flatMap(s=>[st[s].lg,st[s].td]),-10);
-    const y=v=>P.t+(max-v)/(max-min)*(H-P.t-P.b); const bw=(W-P.l-P.r)/SIG.length;
-    let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Average listing gain and gain to date by signal">`;
-    [min,0,max].forEach(v=>{s+=`<line x1="${P.l}" x2="${W-P.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${P.l-4}" y="${y(v)+4}" text-anchor="end">${Math.round(v)}%</text>`});
-    SIG.forEach((k,i)=>{const x=P.l+i*bw+bw*.18, w=bw*.3;
-      [[st[k].lg,"var(--accent)"],[st[k].td,"var(--weak)"]].forEach(([v,c],j)=>{const yy=Math.min(y(v),y(0)),hh=Math.abs(y(v)-y(0));
-        s+=`<rect x="${x+j*w}" y="${yy}" width="${w-2}" height="${Math.max(hh,1)}" rx="2" fill="${c}"><title>${k}: ${f1(v)}%</title></rect>`;});
-      s+=`<text x="${P.l+i*bw+bw/2}" y="${H-8}" text-anchor="middle">${k}</text>`;});
-    document.getElementById("bars").innerHTML=s+"</svg>";
-  })();
+  const SEG = {
+    mainboard: {
+      label: "mainboard", count: "110 mainboard IPOs",
+      signals: ["HIGH","GOOD","WEAK","Knock-out"],
+      color: {HIGH:"var(--high)",GOOD:"var(--good)",WEAK:"var(--weak)","Knock-out":"var(--ko)"},
+      apply: ["HIGH","GOOD"], applyLabel: "APPLY SIGNAL (HIGH + GOOD)",
+      gateText: "grey-market premium ≥10% and QIB ≥10x (HIGH: GMP ≥25%)",
+      liveNums: r => [[r.final,"Score /100"],[r.preopen,"Pre-open /75"],[r.qib,"QIB x"],[r.gmp,"GMP %"]],
+      scatter: {x: r => r.gmp, label: "GMP on final day →", log:false, title:"Grey-market premium vs listing gain", note:"Each dot is one IPO. The dashed line is a perfect forecast."},
+      cols: [["ipo","IPO"],["month","Month"],["signal","Signal"],["gmp","GMP %"],["qib","QIB x"],["nii","NII x"],["rii","Retail x"],["listing_gain","Listing %"],["gain_to_date","To date %"]],
+      method: [
+        ["A · Financials — 30","Revenue and profit growth, return on capital, margins vs peers, debt, cash conversion."],
+        ["B · Valuation — 20","P/E vs listed peers (the largest single weight), PEG, EV/EBITDA or P/B."],
+        ["C · Issue quality — 15","Fresh issue share, use of proceeds, promoter holding, anchor book, lead manager record."],
+        ["D · Demand — 25","QIB 10, grey-market premium 10, NII 3, retail 2 — reweighted after the backtest."],
+        ["E · Market — 10","Nifty vs its 50/200-day averages, India VIX, sector momentum."],
+        ["Decision","Knock-outs (QIB <1x, negative GMP, governance flags) mean skip. Signal met + score 65+ → apply; signal met, lower score → listing gain only; signal not met → apply only at 75+."]]
+    },
+    sme: {
+      label: "SME", count: "145 SME IPOs",
+      signals: ["HIGH","MEDIUM","WEAK","Knock-out"],
+      color: {HIGH:"var(--high)",MEDIUM:"var(--med)",WEAK:"var(--weak)","Knock-out":"var(--ko)"},
+      apply: ["HIGH"], applyLabel: "APPLY SIGNAL (HIGH)",
+      gateText: "total subscription ≥150x (MEDIUM: ≥50x with QIB ≥20x)",
+      liveNums: r => [[r.final,"Score /100"],[r.total,"Total x"],[r.qib,"QIB x"],[r.gmp,"GMP %"]],
+      scatter: {x: r => r.total, label: "Total subscription (log scale) →", log:true, title:"Total subscription vs listing gain", note:"Each dot is one SME IPO. The +90% cluster is NSE Emerge's listing-day cap."},
+      cols: [["ipo","SME IPO"],["month","Month"],["signal","Signal"],["total","Total x"],["qib","QIB x"],["nii","NII x"],["rii","Retail x"],["size","₹ Cr"],["listing_gain","Listing %"],["gain_to_date","To date %"]],
+      method: [
+        ["A · Financials — 25","Growth, ROCE, receivable days (SME-specific), debt, cash conversion."],
+        ["B · Valuation — 15","P/E vs SME/industry peers, PEG, market cap to sales."],
+        ["C · Issue & intermediaries — 20","Merchant banker track record (6 — the biggest SME quality signal), market maker, fresh issue share, use of proceeds, promoter holding, issue size, exchange."],
+        ["D · Demand — 35","Total subscription 12, QIB 10, NII 6, retail 3, GMP 4 (low weight: SME GMP is unreliable)."],
+        ["E · Market — 5","SME index trend and India VIX."],
+        ["Decision","Knock-outs (QIB <1x, total <2x, negative GMP, governance or banker flags) mean skip. HIGH + score 70+ → apply; HIGH, lower score → listing gain only; otherwise apply only at 80+ for the long term. SME red flags include window-dressed profits and swelling receivables. Minimum application is 2 lots (₹2 lakh+)."]]
+    }
+  };
 
-  // Scatter
-  (function(){
-    const W=480,H=260,P={l:34,r:10,t:10,b:30}; const xs=bt.map(r=>r.gmp), ys=bt.map(r=>r.listing_gain);
-    const x0=Math.min(-10,...xs),x1=Math.max(...xs,20),y0=Math.min(-10,...ys),y1=Math.max(...ys,20);
-    const X=v=>P.l+(v-x0)/(x1-x0)*(W-P.l-P.r), Y=v=>P.t+(y1-v)/(y1-y0)*(H-P.t-P.b);
-    let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Scatter of grey-market premium against listing gain">`;
-    [0,50,100].filter(v=>v<=y1).forEach(v=>{s+=`<line x1="${P.l}" x2="${W-P.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${P.l-4}" y="${Y(v)+4}" text-anchor="end">${v}%</text>`});
-    [0,25,50,75,100].filter(v=>v<=x1).forEach(v=>{s+=`<text x="${X(v)}" y="${H-12}" text-anchor="middle">${v}%</text>`});
-    s+=`<text x="${P.l+4}" y="${P.t+10}" text-anchor="start">Listing gain ↑ · GMP on final day →</text>`;
-    const lo=Math.max(x0,y0),hi=Math.min(x1,y1); s+=`<line x1="${X(lo)}" y1="${Y(lo)}" x2="${X(hi)}" y2="${Y(hi)}" stroke="var(--muted)" stroke-dasharray="4 4" opacity=".6"/>`;
-    bt.forEach(r=>{s+=`<circle cx="${X(r.gmp)}" cy="${Y(r.listing_gain)}" r="4" fill="${COL[r.signal]}" fill-opacity=".75"><title>${esc(r.ipo)}: GMP ${f1(r.gmp)}%, listed ${f1(r.listing_gain)}%</title></circle>`});
-    document.getElementById("scatter").innerHTML=s+"</svg>";
-    document.getElementById("slegend").innerHTML=SIG.map(k=>`<span><i style="background:${COL[k]}"></i>${k}</span>`).join("");
-  })();
+  let seg = (location.hash.match(/seg=(\w+)/)||[])[1] || "mainboard";
+  document.querySelectorAll(".tab").forEach(t => t.onclick = () => { seg = t.dataset.seg; history.replaceState(null,"","#seg="+seg); render(); });
+  ["mainboard","sme"].forEach(s => { const d = ALL[s]; const el = document.getElementById("n-"+s); if (d && el) el.textContent = " · " + d.tracker.length + " live"; });
 
-  // Table
-  let filt="All", key="listing_gain", asc=false, q="";
-  const chips=document.getElementById("chips");
-  chips.innerHTML=["All",...SIG].map(s=>`<button class="chip${s==="All"?" on":""}" data-s="${s}">${s}</button>`).join("");
-  chips.onclick=e=>{const b=e.target.closest(".chip"); if(!b) return; filt=b.dataset.s; chips.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c===b)); draw();};
-  document.getElementById("q").oninput=e=>{q=e.target.value.toLowerCase(); draw();};
-  const mOrd={Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,Jul:7,Aug:8,Sep:9,Oct:10,Nov:11,Dec:12};
-  document.querySelectorAll("#bt th").forEach(th=>th.onclick=()=>{const k=th.dataset.k; asc = key===k ? !asc : (k==="ipo"||k==="month"); key=k; draw();});
-  function draw(){
-    let rows=bt.filter(r=>(filt==="All"||r.signal===filt)&&r.ipo.toLowerCase().includes(q));
-    rows.sort((a,b)=>{let x=a[key],y=b[key]; if(key==="month"){x=mOrd[x];y=mOrd[y];} if(key==="signal"){x=SIG.indexOf(x);y=SIG.indexOf(y);}
-      return (typeof x==="string"? x.localeCompare(y) : x-y) * (asc?1:-1);});
-    document.querySelector("#bt tbody").innerHTML=rows.map(r=>`<tr><td>${esc(r.ipo)}</td><td>${r.month}</td><td>${badge(r.signal)}</td><td>${f1(r.gmp)}</td><td>${f1(r.qib)}</td><td>${f1(r.nii)}</td><td>${f1(r.rii)}</td><td>${pct(r.listing_gain)}</td><td>${pct(r.gain_to_date)}</td></tr>`).join("");
-    document.querySelectorAll("#bt th").forEach(th=>{th.classList.toggle("sorted",th.dataset.k===key); th.classList.toggle("asc",th.dataset.k===key&&asc);});
-    const up=rows.filter(r=>r.listing_gain>0).length;
-    document.getElementById("count").textContent=`${rows.length} IPOs · ${up} listed up (${rows.length?Math.round(100*up/rows.length):0}%)`;
+  function render(){
+    document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-selected", String(t.dataset.seg === seg)));
+    const C = SEG[seg], D = ALL[seg] || {tracker:[],backtest:[]};
+    const bt = D.backtest, today = new Date().toISOString().slice(0,10);
+    const up = D.tracker.filter(r => (r.close||"") >= today).sort((a,b) => a.close.localeCompare(b.close));
+    const past = D.tracker.filter(r => (r.close||"") < today).sort((a,b) => (b.close||"").localeCompare(a.close||""));
+    const st = s => { const g = bt.filter(r => r.signal === s); return {n:g.length, up:g.filter(r=>r.listing_gain>0).length, lg:avg(g.map(r=>r.listing_gain)), td:avg(g.map(r=>r.gain_to_date))}; };
+    const S = Object.fromEntries(C.signals.map(s => [s, st(s)]));
+    const ap = bt.filter(r => C.apply.includes(r.signal)), apUp = ap.filter(r=>r.listing_gain>0).length;
+    const allUp = bt.filter(r=>r.listing_gain>0).length;
+
+    document.getElementById("view").innerHTML = `
+      <section id="live"><h2>Live ${C.label} tracker</h2>
+        <p class="sub">Scored on closing day once subscription and grey-market data are in. Earlier entries show a first score or a provisional signal.</p>
+        <div class="cards">${[...up,...past].map(r => `
+          <article class="card">
+            <div class="top"><div><h3>${esc(r.ipo)}</h3><div class="close">Closes ${fmtDate(r.close)}</div></div>${badge(r.signal)}</div>
+            <div class="decision ${decClass(r.decision||"")}">${esc(r.decision)}</div>
+            <div class="nums">${C.liveNums(r).map(([v,l]) => `<div><b>${f1(v)}</b><span>${l}</span></div>`).join("")}</div>
+            ${r.listing_gain!=null||r.gain_3m!=null ? `<div class="nums"><div><b>${pct(r.listing_gain)}</b><span>Listing %</span></div><div><b>${pct(r.gain_3m)}</b><span>3-month %</span></div></div>` : ""}
+            <p class="notes">${esc(r.notes)}</p>
+          </article>`).join("") || `<p class="sub">No ${C.label} IPOs tracked yet.</p>`}</div>
+      </section>
+      <section id="backtest"><h2>2026 ${C.label} backtest</h2>
+        <p class="sub">${C.count} listed in 2026. Signal: ${C.gateText}. "Listed up" means the listing price was above the issue price; a flat listing counts as a miss. Overall, ${allUp} of ${bt.length} (${Math.round(100*allUp/Math.max(bt.length,1))}%) listed up.</p>
+        <div class="tiles">
+          <div class="tile"><div class="k" style="color:var(--accent)">${C.applyLabel}</div><div class="v">${ap.length?Math.round(100*apUp/ap.length):0}%</div><div class="d">${apUp} of ${ap.length} listed up · avg ${f1(avg(ap.map(r=>r.listing_gain)))}%</div></div>
+          ${C.signals.map(s => `<div class="tile"><div class="k" style="color:${C.color[s]}">${s.toUpperCase()}</div><div class="v">${S[s].n?Math.round(100*S[s].up/S[s].n):0}%</div><div class="d">${S[s].up} of ${S[s].n} listed up · avg ${f1(S[s].lg)}%</div></div>`).join("")}
+        </div>
+        <div class="charts">
+          <div class="chartbox"><h4>Average return by signal</h4><p>Listing-day gain and gain from issue price to late Nov 2026.</p><div id="bars"></div>
+            <div class="legend"><span><i style="background:var(--accent)"></i>Listing gain</span><span><i style="background:var(--weak)"></i>Gain to date</span></div></div>
+          <div class="chartbox"><h4>${C.scatter.title}</h4><p>${C.scatter.note}</p><div id="scatter"></div>
+            <div class="legend">${C.signals.map(k=>`<span><i style="background:${C.color[k]}"></i>${k}</span>`).join("")}</div></div>
+        </div>
+        <div class="controls" id="chips">${["All",...C.signals].map(s=>`<button class="chip${s==="All"?" on":""}" data-s="${s}">${s}</button>`).join("")}</div>
+        <div class="controls"><input type="search" id="q" placeholder="Search IPO name"><span class="count" id="count"></span></div>
+        <div class="tablewrap"><table id="bt"><thead><tr>${C.cols.map(([k,l])=>`<th data-k="${k}">${l}</th>`).join("")}</tr></thead><tbody></tbody></table></div>
+      </section>
+      <section id="method"><h2>How the ${C.label} score works</h2>
+        <div class="method">${C.method.map(([k,p])=>`<div class="tile"><div class="k">${k}</div><p>${p}</p></div>`).join("")}</div>
+      </section>`;
+
+    // bars
+    (function(){
+      const W=420,H=220,P={l:34,r:8,t:10,b:28}, vals=C.signals.flatMap(s=>[S[s].lg,S[s].td]);
+      const max=Math.max(...vals,10), min=Math.min(...vals,-10), y=v=>P.t+(max-v)/(max-min)*(H-P.t-P.b), bw=(W-P.l-P.r)/C.signals.length;
+      let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Average listing gain and gain to date by signal">`;
+      [min,0,max].forEach(v=>{s+=`<line x1="${P.l}" x2="${W-P.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${P.l-4}" y="${y(v)+4}" text-anchor="end">${Math.round(v)}%</text>`});
+      C.signals.forEach((k,i)=>{const x=P.l+i*bw+bw*.18, w=bw*.3;
+        [[S[k].lg,"var(--accent)"],[S[k].td,"var(--weak)"]].forEach(([v,c],j)=>{const yy=Math.min(y(v),y(0)), hh=Math.abs(y(v)-y(0));
+          s+=`<rect x="${x+j*w}" y="${yy}" width="${w-2}" height="${Math.max(hh,1)}" rx="2" fill="${c}"><title>${k}: ${f1(v)}%</title></rect>`;});
+        s+=`<text x="${P.l+i*bw+bw/2}" y="${H-8}" text-anchor="middle">${k}</text>`;});
+      document.getElementById("bars").innerHTML=s+"</svg>";
+    })();
+    // scatter
+    (function(){
+      const W=480,H=260,P={l:34,r:10,t:10,b:30}, sc=C.scatter;
+      const tx = v => sc.log ? Math.log10(Math.max(v,0.1)) : v;
+      const xs=bt.map(r=>tx(sc.x(r))), ys=bt.map(r=>r.listing_gain);
+      const x0=sc.log?-1:Math.min(-10,...xs), x1=sc.log?Math.max(3.5,...xs):Math.max(...xs,20), y0=Math.min(-25,...ys), y1=Math.max(...ys,20);
+      const X=v=>P.l+(v-x0)/(x1-x0)*(W-P.l-P.r), Y=v=>P.t+(y1-v)/(y1-y0)*(H-P.t-P.b);
+      let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(sc.title)}">`;
+      [0,50,100].filter(v=>v<=y1).forEach(v=>{s+=`<line x1="${P.l}" x2="${W-P.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${P.l-4}" y="${Y(v)+4}" text-anchor="end">${v}%</text>`});
+      if (sc.log) [1,10,100,1000].forEach(v=>{ if(Math.log10(v)<=x1) s+=`<text x="${X(Math.log10(v))}" y="${H-12}" text-anchor="middle">${v}x</text>`});
+      else { [0,25,50,75,100].filter(v=>v<=x1).forEach(v=>{s+=`<text x="${X(v)}" y="${H-12}" text-anchor="middle">${v}%</text>`});
+        const lo=Math.max(x0,y0),hi=Math.min(x1,y1); s+=`<line x1="${X(lo)}" y1="${Y(lo)}" x2="${X(hi)}" y2="${Y(hi)}" stroke="var(--muted)" stroke-dasharray="4 4" opacity=".6"/>`; }
+      s+=`<text x="${P.l+4}" y="${P.t+10}" text-anchor="start">Listing gain ↑ · ${sc.label}</text>`;
+      bt.forEach(r=>{s+=`<circle cx="${X(tx(sc.x(r)))}" cy="${Y(r.listing_gain)}" r="4" fill="${C.color[r.signal]}" fill-opacity=".75"><title>${esc(r.ipo)}: ${f1(sc.x(r))}${sc.log?'x':'%'}, listed ${f1(r.listing_gain)}%</title></circle>`});
+      document.getElementById("scatter").innerHTML=s+"</svg>";
+    })();
+    // table
+    let filt="All", key="listing_gain", asc=false, q="";
+    const mOrd={Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,Jul:7,Aug:8,Sep:9,Oct:10,Nov:11,Dec:12};
+    const chips=document.getElementById("chips");
+    chips.onclick=e=>{const b=e.target.closest(".chip"); if(!b) return; filt=b.dataset.s; chips.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c===b)); draw();};
+    document.getElementById("q").oninput=e=>{q=e.target.value.toLowerCase(); draw();};
+    document.querySelectorAll("#bt th").forEach(th=>th.onclick=()=>{const k=th.dataset.k; asc = key===k ? !asc : (k==="ipo"||k==="month"); key=k; draw();});
+    const cell = (k,r) => k==="ipo" ? esc(r.ipo) : k==="month" ? r.month : k==="signal" ? badge(r.signal) : (k==="listing_gain"||k==="gain_to_date") ? pct(r[k]) : f1(r[k]);
+    function draw(){
+      let rows=bt.filter(r=>(filt==="All"||r.signal===filt)&&r.ipo.toLowerCase().includes(q));
+      rows.sort((a,b)=>{let x=a[key],y=b[key]; if(key==="month"){x=mOrd[x];y=mOrd[y];} if(key==="signal"){x=C.signals.indexOf(x);y=C.signals.indexOf(y);}
+        if(x==null) x=-1e9; if(y==null) y=-1e9; return (typeof x==="string"? x.localeCompare(y) : x-y) * (asc?1:-1);});
+      document.querySelector("#bt tbody").innerHTML=rows.map(r=>`<tr>${C.cols.map(([k])=>`<td>${cell(k,r)}</td>`).join("")}</tr>`).join("");
+      document.querySelectorAll("#bt th").forEach(th=>{th.classList.toggle("sorted",th.dataset.k===key); th.classList.toggle("asc",th.dataset.k===key&&asc);});
+      const u=rows.filter(r=>r.listing_gain>0).length;
+      document.getElementById("count").textContent=`${rows.length} IPOs · ${u} listed up (${rows.length?Math.round(100*u/rows.length):0}%)`;
+    }
+    draw();
   }
-  draw();
+  render();
 })();
 </script>
 </body>

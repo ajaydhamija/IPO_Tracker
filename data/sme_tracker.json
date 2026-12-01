@@ -1,0 +1,5 @@
+[
+ {"ipo":"A J Packaging","close":"2026-12-03","decision":"PROVISIONAL: AVOID so far (rescore 3 Dec)","signal":"WEAK","final":null,"preopen":null,"total":5.02,"qib":11.65,"nii":2.01,"rii":2.59,"gmp":null,"listing_gain":null,"gain_3m":null,"scored":"2026-12-01","notes":"₹180, ₹54 Cr, P/E ~17.7x. Mid-issue subscription only; needs 150x+ total for the HIGH signal. Fundamentals not yet scored."},
+ {"ipo":"Airpro Technology","close":"2026-12-01","decision":"SKIP – knock-out (total below 2x)","signal":"Knock-out","final":null,"preopen":null,"total":1.8,"qib":0,"nii":1.19,"rii":2.42,"gmp":null,"listing_gain":null,"gain_3m":null,"scored":"2026-12-01","notes":"₹99, ₹35.6 Cr, P/E ~15.6x. Closed at 1.8x with no QIB demand. Logged to track the knock-out outcome."},
+ {"ipo":"Shree Siddhivinayak Greentech","close":"2026-11-27","decision":"Not scored — closed before tracking began","signal":"Knock-out","final":null,"preopen":null,"total":1.69,"qib":4.27,"nii":0.97,"rii":2.35,"gmp":null,"listing_gain":null,"gain_3m":null,"scored":"2026-12-01","notes":"₹142, ₹93.7 Cr. Closed at 1.69x (knock-out zone). Logged to track the outcome."}
+]
