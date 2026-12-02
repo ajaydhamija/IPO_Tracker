@@ -1,5 +1,5 @@
 window.IPO_DATA = {
- "updated": "1 Dec 2026, 9:20 PM IST",
+ "updated": "2 Dec 2026, 3:05 PM IST",
  "mainboard": {
   "tracker": [
    {
@@ -32,7 +32,7 @@ window.IPO_DATA = {
     "listing_gain": null,
     "gain_3m": null,
     "scored": "2026-12-01",
-    "notes": "₹60–65, ₹175.5 Cr, 100% fresh (working capital). Post-issue P/E ~24x vs Power Mech ~19x; RoCE 21%. Order book ₹1,762 Cr. Small lead manager."
+    "notes": "₹60–65, ₹175.5 Cr, 100% fresh (working capital). Post-issue P/E ~24x vs Power Mech ~19x; RoCE 21%. Order book ₹1,762 Cr. Small lead manager. Pre-open approximate."
    },
    {
     "ipo": "Swara Baby Products",
@@ -60,11 +60,11 @@ window.IPO_DATA = {
     "qib": null,
     "nii": null,
     "rii": null,
-    "gmp": 25,
+    "gmp": 25.0,
     "listing_gain": null,
     "gain_3m": null,
     "scored": "2026-12-01",
-    "notes": "₹625–657, ₹2,831 Cr, 100% OFS. PAT ₹156→437 Cr, RoNW 25%. ~46x FY26 PAT; FY26 cash flow 46% of EBITDA; top-10 customers 60%; 3 US FDA observations (Oct 2026)."
+    "notes": "₹625–657, ₹2,831 Cr, 100% OFS (promoter + PE). Strong growth: PAT ₹156→437 Cr, RoNW 25%. ~46x FY26 PAT; FY26 cash flow only 46% of EBITDA; top-10 customers 60%; 3 US FDA observations (Oct 2026)."
    },
    {
     "ipo": "TMC Transformers",
@@ -96,7 +96,7 @@ window.IPO_DATA = {
     "listing_gain": null,
     "gain_3m": null,
     "scored": "2026-12-01",
-    "notes": "₹450–473, ₹1,113 Cr (54% fresh, mostly debt repayment). ~42x vs peers ~54–56x. FY26 PAT +312% but Q1 FY27 PAT −84% YoY. Strong lead managers."
+    "notes": "₹450–473, ₹1,113 Cr (54% fresh, mostly debt repayment). ~42x vs Poly Medicure/Laxmi Dental ~54–56x. FY26 PAT jumped 312% but Q1 FY27 PAT fell 84% YoY — watch earnings quality. Strong lead managers."
    },
    {
     "ipo": "Travelstack Tech",
@@ -108,11 +108,11 @@ window.IPO_DATA = {
     "qib": null,
     "nii": null,
     "rii": null,
-    "gmp": 0,
+    "gmp": 0.0,
     "listing_gain": null,
     "gain_3m": null,
     "scored": "2026-12-01",
-    "notes": "₹166–175, ₹663 Cr (₹200 Cr fresh). First profit in FY26 but ~64x earnings, 1.8% EBITDA margin, negative operating cash flow 3 years running."
+    "notes": "₹166–175, ₹663 Cr (₹200 Cr fresh). First profit in FY26 (₹43 Cr) but ~64x earnings, 1.8% EBITDA margin, operating cash flow negative 3 years running."
    },
    {
     "ipo": "Foodlink F&B Holdings",
@@ -129,6 +129,22 @@ window.IPO_DATA = {
     "gain_3m": null,
     "scored": "2026-12-01",
     "notes": "Lists ~3 Dec. Logged only to track the WEAK signal's outcome."
+   },
+   {
+    "ipo": "Gujarat Victory Forgings",
+    "close": "2026-12-09",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 45,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": null,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-02",
+    "notes": "₹142–152, ₹281.2 Cr (35% fresh, 65% promoter OFS), opens 7 Dec, anchor 4 Dec. Copper scrap recycler; PAT ₹6→20 Cr FY23–25, H1 FY26 ₹22 Cr; ~25x annualised H1 earnings, ~55x FY25. Thin 3–5% margins. Pre-open approximate (FY26 full-year figures, peers, cash flow not found). GMP not yet quoted."
    }
   ],
   "backtest": [
@@ -1367,11 +1383,11 @@ window.IPO_DATA = {
     "ipo": "Airpro Technology",
     "close": "2026-12-01",
     "decision": "SKIP – knock-out (total below 2x)",
-    "signal": "Knock-out",
+    "signal": "AVOID",
     "final": null,
     "preopen": null,
     "total": 1.8,
-    "qib": 0,
+    "qib": 0.0,
     "nii": 1.19,
     "rii": 2.42,
     "gmp": null,
@@ -1384,7 +1400,7 @@ window.IPO_DATA = {
     "ipo": "Shree Siddhivinayak Greentech",
     "close": "2026-11-27",
     "decision": "Not scored — closed before tracking began",
-    "signal": "Knock-out",
+    "signal": "AVOID",
     "final": null,
     "preopen": null,
     "total": 1.69,
@@ -1392,10 +1408,95 @@ window.IPO_DATA = {
     "nii": 0.97,
     "rii": 2.35,
     "gmp": null,
-    "listing_gain": null,
+    "listing_gain": -0.7,
     "gain_3m": null,
     "scored": "2026-12-01",
     "notes": "₹142, ₹93.7 Cr. Closed at 1.69x (knock-out zone). Logged to track the outcome."
+   },
+   {
+    "ipo": "Vishwas Refoils & Consumer",
+    "close": "2026-12-07",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 48,
+    "total": null,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": 3.3,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-02",
+    "notes": "BSE SME, ₹85–90, ₹25.8 Cr, 100% fresh (refinery capex). Revenue ₹80→310 Cr, PAT ₹0.7→5.1 Cr FY24–26; ~17x post-issue P/E vs peers 12–23x. Risk: 1.6% net margin, odd net-worth figures; receivables/cash flow estimated. Lead manager Cumulative Capital."
+   },
+   {
+    "ipo": "Yogiraj Powertech",
+    "close": "2026-12-09",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 40,
+    "total": null,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": 0.0,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-02",
+    "notes": "NSE Emerge, fixed ₹81, ₹52.7 Cr fresh (working capital). ~22x post-issue P/E vs industry 16.8x; D/E ~1.5 pre-issue; top-5 customers 91%. Red flag likely: FY25 PAT tripled (₹2.7→8.1 Cr) on 6% revenue growth (−8 if confirmed). Latest financials only to Sep 2025."
+   },
+   {
+    "ipo": "Cloud Interiors",
+    "close": "2026-12-09",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 44,
+    "total": null,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": 0.0,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-02",
+    "notes": "BSE SME, ₹64–66, ₹43 Cr (~86% fresh; capex + working capital). ~15x post-issue EPS; ROCE ~32%. Data caveat: published FY25 PAT looks wrong (₹33 Cr on ₹33 Cr income); receivables, cash flow, peers, market maker not found. Lead manager Axial Capital."
+   },
+   {
+    "ipo": "Shree Balajee Tapes & Packaging",
+    "close": "2026-12-08",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 38,
+    "total": null,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": 0.0,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-02",
+    "notes": "NSE Emerge, fixed ₹114, ₹16.5 Cr, 100% fresh (capex for inks/adhesives/BOPP tapes + WC). Rev ₹8→14 Cr, PAT ₹0.8→2.8 Cr FY24–26; ~22x post-issue P/E vs peers ~20x. Risks: receivables 144 days (likely −4 red flag), weak cash flow, new lead manager Credora; 81% revenue from Assam. Promoter holding estimated. GMP not yet quoted."
+   },
+   {
+    "ipo": "Shreyas Fabtech",
+    "close": "2026-12-09",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 55,
+    "total": null,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": 0.0,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-02",
+    "notes": "NSE Emerge, ₹66–70, ₹40.4 Cr, 100% fresh (mostly working capital). PAT ₹4.9→13.1 Cr FY24–26; ~11x post-issue P/E vs Sambhv ~25x; RoNW 41%. Risks: largest customer 58% (−3 flag), ₹19 Cr land bought from promoter (−3 flag), FY26 revenue fell 14%, 26% capacity use. Lead manager Gretex, MM Rikhav. Pre-open approximate; FY24–25 cash flow not found. GMP not yet quoted."
    }
   ],
   "backtest": [
