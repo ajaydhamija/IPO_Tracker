@@ -1,22 +1,22 @@
 window.IPO_DATA = {
- "updated": "2 Dec 2026, 3:25 PM IST",
+ "updated": "3 Dec 2026, 3:05 PM IST",
  "mainboard": {
   "tracker": [
    {
     "ipo": "Matangi Rubber",
     "close": "2026-12-03",
-    "decision": "PROVISIONAL: APPLY – hold candidate (rescore 3 Dec)",
+    "decision": "APPLY – hold candidate",
     "signal": "GOOD",
-    "final": 69.5,
+    "final": 76,
     "preopen": 56,
-    "qib": 10.52,
-    "nii": 11.42,
-    "rii": 8.47,
-    "gmp": 19.8,
+    "qib": 56.61,
+    "nii": 438.24,
+    "rii": 92.23,
+    "gmp": 23,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-01",
-    "notes": "₹163–172, ₹125 Cr, 79% fresh (debt + recycling/solid-tyre plants). P/E ~16.6x vs Ceat 20.5x. Risks: top-10 customers 87%, small lead manager. Day-1 subscription; CFO and market rows estimated."
+    "scored": "2026-12-03",
+    "notes": "Final day 2:44 PM: 156x total, QIB 56.6x, NII 438x, retail 92x; GMP ~23% (₹39–40, 2 trackers). Strength: P/E ~16.6x vs Ceat 20.5x, 79% fresh. Risk: top-10 customers 87%, small lead manager. No red flags; CFO and market rows estimated."
    },
    {
     "ipo": "Monomark Engineering",
@@ -60,7 +60,7 @@ window.IPO_DATA = {
     "qib": null,
     "nii": null,
     "rii": null,
-    "gmp": 25.0,
+    "gmp": 25,
     "listing_gain": null,
     "gain_3m": null,
     "scored": "2026-12-01",
@@ -108,7 +108,7 @@ window.IPO_DATA = {
     "qib": null,
     "nii": null,
     "rii": null,
-    "gmp": 0.0,
+    "gmp": 0,
     "listing_gain": null,
     "gain_3m": null,
     "scored": "2026-12-01",
@@ -125,7 +125,7 @@ window.IPO_DATA = {
     "nii": 2.98,
     "rii": 7.31,
     "gmp": 0.65,
-    "listing_gain": null,
+    "listing_gain": 0.52,
     "gain_3m": null,
     "scored": "2026-12-01",
     "notes": "Lists ~3 Dec. Logged only to track the WEAK signal's outcome."
@@ -145,6 +145,22 @@ window.IPO_DATA = {
     "gain_3m": null,
     "scored": "2026-12-02",
     "notes": "₹142–152, ₹281.2 Cr (35% fresh, 65% promoter OFS), opens 7 Dec, anchor 4 Dec. Copper scrap recycler; PAT ₹6→20 Cr FY23–25, H1 FY26 ₹22 Cr; ~25x annualised H1 earnings, ~55x FY25. Thin 3–5% margins. Pre-open approximate (FY26 full-year figures, peers, cash flow not found). GMP not yet quoted."
+   },
+   {
+    "ipo": "Mehta Hitech Industries",
+    "close": "2026-12-10",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 45,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": null,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-03",
+    "notes": "Opens 8 Dec; price band not yet announced. 100% fresh (62 lakh shares; ₹70 Cr Sanand plant capex + ₹30 Cr WC). Laser/CNC machine maker; revenue ₹155→329 Cr FY23–26 but FY26 PAT fell 35% (₹18.5→12.0 Cr), EBITDA margin down. Lead manager Beeline. Pre-open approximate (valuation, cash flow unknown). GMP not yet quoted."
    }
   ],
   "backtest": [
@@ -1365,19 +1381,19 @@ window.IPO_DATA = {
    {
     "ipo": "A J Packaging",
     "close": "2026-12-03",
-    "decision": "PROVISIONAL: AVOID so far (rescore 3 Dec)",
+    "decision": "SKIP",
     "signal": "WEAK",
-    "final": null,
-    "preopen": null,
-    "total": 5.02,
-    "qib": 11.65,
-    "nii": 2.01,
-    "rii": 2.59,
-    "gmp": null,
+    "final": 59.5,
+    "preopen": 41.5,
+    "total": 19.25,
+    "qib": 12.83,
+    "nii": 25,
+    "rii": 20.38,
+    "gmp": 10.8,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-01",
-    "notes": "₹180, ₹54 Cr, P/E ~17.7x. Mid-issue subscription only; needs 150x+ total for the HIGH signal. Fundamentals not yet scored."
+    "scored": "2026-12-03",
+    "notes": "Final day 2:30 PM: 19x total (far below 150x gate), QIB 12.8x; GMP ~11% (₹13–26, trackers disagree). Strength: PAT ₹2.4→7.9 Cr FY23–26, ~24x FY26 P/E vs peers ~28x. Risk: revenue flat (~7% CAGR), D/E ~0.75 post-issue, 3.5% margin. No red flags; receivable days, cash flow and mcap/sales estimated."
    },
    {
     "ipo": "Airpro Technology",
