@@ -1,5 +1,5 @@
 window.IPO_DATA = {
- "updated": "4 Dec 2026, 3:30 PM IST",
+ "updated": "7 Dec 2026, 3:30 PM IST",
  "mainboard": {
   "tracker": [
    {
@@ -53,18 +53,18 @@ window.IPO_DATA = {
    {
     "ipo": "Encube Ethicals",
     "close": "2026-12-07",
-    "decision": "PRE-OPEN – rescore on close day",
-    "signal": null,
-    "final": null,
-    "preopen": 52,
-    "qib": null,
-    "nii": null,
-    "rii": null,
-    "gmp": 25,
+    "decision": "APPLY – hold candidate",
+    "signal": "HIGH",
+    "final": 68,
+    "preopen": 46.5,
+    "qib": 226.36,
+    "nii": 62.93,
+    "rii": 7.88,
+    "gmp": 35,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-01",
-    "notes": "₹625–657, ₹2,831 Cr, 100% OFS (promoter + PE). Strong growth: PAT ₹156→437 Cr, RoNW 25%. ~46x FY26 PAT; FY26 cash flow only 46% of EBITDA; top-10 customers 60%; 3 US FDA observations (Oct 2026)."
+    "scored": "2026-12-07",
+    "notes": "Final day EOD: 81.8x total, QIB 226x, NII 63x, retail 7.9x; GMP ~35% (₹225–234, 3 trackers). Strength: huge QIB book, PAT ₹156→437 Cr FY24–26, 36% EBITDA margin, D/E 0.11. Risk: ~46x FY26 P/E (~59% above peer median), 100% OFS, FY26 cash flow 46% of EBITDA and H1 FY27 negative, Goa plant 89% of revenue with 3 USFDA observations. No red flags ticked; revenue CAGR is 2-yr, EV/EBITDA premium and pharma momentum estimated, anchor names not verified. Lists ~10 Dec."
    },
    {
     "ipo": "TMC Transformers",
@@ -177,6 +177,70 @@ window.IPO_DATA = {
     "gain_3m": null,
     "scored": "2026-12-04",
     "notes": "Opens 8 Dec. ₹211–222, ₹975 Cr (₹800 Cr fresh: ₹375 Cr debt repayment + ₹318 Cr Baddi capex; ₹175 Cr OFS). Auto gears; revenue ₹536→734 Cr, PAT ₹6.7→33.5 Cr FY24–26. ~42x post-issue P/E; D/E 3.2x pre-issue falls to ~0.1x; 4.6% PAT margin; promoter 59.9% post. Strong lead managers (JM, Axis, Motilal). Pre-open approximate (cash flow, peers, anchors unknown). GMP not yet quoted."
+   },
+   {
+    "ipo": "InCred Holdings",
+    "close": "2026-12-11",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 50,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": 1.9,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-07",
+    "notes": "Opens 9 Dec. ₹123–130, ₹1,494 Cr (₹750 Cr fresh to grow lending capital + ₹744 Cr OFS). NBFC; income ₹1,296→2,573 Cr, PAT ₹309→416 Cr FY24–26; ~14.8x post-issue P/E, ~2x P/B; RoE only 10%, D/E 2.5–3x; promoter just 19% post. Strong lead managers (Kotak, UBS, Nomura, IIFL). Pre-open approximate (peer valuation, anchors unknown)."
+   },
+   {
+    "ipo": "Veritas Finance",
+    "close": "2026-12-11",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 47,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": 1.4,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-07",
+    "notes": "Opens 9 Dec. ₹333–351, ₹1,184 Cr (₹900 Cr fresh + ₹284 Cr OFS). MSME lender, AUM ₹9,134 Cr; PAT ₹245→330 Cr FY24–26; ~13.9x P/E, ~1.5x P/B vs Five Star/Aptus/SBFC 1.6–2.6x. Risk: RoNW 11%, Stage-3 up 1.8%→2.5% with lower coverage; PE-owned, no large promoter. Pre-open approximate."
+   },
+   {
+    "ipo": "Lalbaba Engineering",
+    "close": "2026-12-14",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 46,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": 5.9,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-07",
+    "notes": "Opens 10 Dec. ₹400–422, ₹967 Cr (₹680 Cr fresh: ₹265 Cr Haldia capex + ₹250 Cr debt; ₹287 Cr OFS). Revenue ₹600→1,098 Cr, PAT ₹27→71 Cr FY24–26; ~70x FY26 P/E on ₹5,000 Cr mcap. Debt falls to ~0.1x post-issue; promoter 81% post. Strong LMs (IIFL, Motilal, Nuvama). Pre-open approximate (peers, cash flow unknown)."
+   },
+   {
+    "ipo": "Social Worth Technologies (Fibe)",
+    "close": "2026-12-14",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 50,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": 5.3,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-07",
+    "notes": "Opens 10 Dec. ₹170–179, ₹1,419 Cr (₹750 Cr fresh for lending capital + ₹668 Cr OFS). Digital lender; income ₹780→1,601 Cr, PAT ₹101→257 Cr FY24–26; ~15x post-issue P/E, 2.6x P/B. Risk: no identifiable promoter, RoE 13% (H1 FY27 lower), borrowings nearly doubled in FY26. Strong LMs (Kotak, Axis, JM, DAM). Pre-open approximate."
    }
   ],
   "backtest": [
@@ -1448,19 +1512,19 @@ window.IPO_DATA = {
    {
     "ipo": "Vishwas Refoils & Consumer",
     "close": "2026-12-07",
-    "decision": "PRE-OPEN – rescore on close day",
-    "signal": null,
-    "final": null,
-    "preopen": 48,
-    "total": null,
-    "qib": null,
-    "nii": null,
-    "rii": null,
-    "gmp": 3.3,
+    "decision": "SKIP",
+    "signal": "WEAK",
+    "final": 59.5,
+    "preopen": 51,
+    "total": 7.64,
+    "qib": 2.76,
+    "nii": 15.62,
+    "rii": 6.75,
+    "gmp": 1.1,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-02",
-    "notes": "BSE SME, ₹85–90, ₹25.8 Cr, 100% fresh (refinery capex). Revenue ₹80→310 Cr, PAT ₹0.7→5.1 Cr FY24–26; ~17x post-issue P/E vs peers 12–23x. Risk: 1.6% net margin, odd net-worth figures; receivables/cash flow estimated. Lead manager Cumulative Capital."
+    "scored": "2026-12-07",
+    "notes": "Final day 3 PM: 7.6x total (investorgain later showed 9.65x), QIB 2.8x, NII 15.6x, retail 6.8x; GMP ~1% (₹1, 2 trackers). Strength: 100% fresh for refinery capex, revenue ₹80→310 Cr FY24–26. Risk: 1.6% net margin, Q1 FY27 annualised P/E ~30x, promoter ~59% post. No red flags; receivable days, cash flow, mcap/sales estimated; CAGRs are 2-yr. Lists ~10 Dec."
    },
    {
     "ipo": "Yogiraj Powertech",
@@ -1563,6 +1627,23 @@ window.IPO_DATA = {
     "gain_3m": null,
     "scored": "2026-12-04",
     "notes": "NSE Emerge, opens 9 Dec. ₹101–106, ₹55.1 Cr, 100% fresh (mostly working capital). Jewellery; revenue ₹58→157 Cr, PAT ₹2.5→12.7 Cr FY24–26; ~11x post-issue P/E; promoter 69% post. Risk: revenue more than doubled in FY26 — check cash flow/inventory; D/E ~1x pre-issue; lead manager SVK Finvalue. Pre-open approximate. GMP not yet quoted."
+   },
+   {
+    "ipo": "Sobo Films Holdings",
+    "close": "2026-12-11",
+    "decision": "PRE-OPEN – leaning SKIP (revenue −68%, PAT −53% in FY26; ~46x FY26 P/E)",
+    "signal": null,
+    "final": null,
+    "preopen": 24,
+    "total": null,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": 0,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-07",
+    "notes": "BSE SME, opens 9 Dec. Fixed ₹81, ₹27.8 Cr, 100% fresh (mostly working capital). Revenue ₹68.8→22.4 Cr, PAT ₹4.3→2.0 Cr FY25–26; mcap ₹93 Cr ≈ 4x sales. Lead manager and market maker both Comfort Securities; promoter 70% post. Pre-open approximate (receivables, cash flow estimated). GMP nil."
    }
   ],
   "backtest": [
