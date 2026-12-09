@@ -1,5 +1,5 @@
 window.IPO_DATA = {
- "updated": "8 Dec 2026, 3:25 PM IST",
+ "updated": "9 Dec 2026, 3:25 PM IST",
  "mainboard": {
   "tracker": [
    {
@@ -29,7 +29,7 @@ window.IPO_DATA = {
     "nii": 137.32,
     "rii": 52.03,
     "gmp": 33.3,
-    "listing_gain": null,
+    "listing_gain": 24,
     "gain_3m": null,
     "scored": "2026-12-04",
     "notes": "Final day intraday (ipowatch): 56.8x total, QIB 4.76x, NII 137x, retail 52x; GMP ~33% (₹21–22, 2 trackers). QIB below the 10x gate — if final QIB closes ≥10x the sheet flips to APPLY – hold candidate (score 72, HIGH). Strength: 100% fresh, ~24x P/E vs peer avg 27x, PAT CAGR ~32%. Risk: top-5 customers 79% (Q1 91%), weak cash conversion (~33%), 4.6% margin, small lead manager (Holani). No red flags; post-issue RoCE, EV/EBITDA, market rows estimated; sources disagree on intraday subscription (31–78x)."
@@ -45,7 +45,7 @@ window.IPO_DATA = {
     "nii": 0.24,
     "rii": 0.24,
     "gmp": 0.3,
-    "listing_gain": null,
+    "listing_gain": 0,
     "gain_3m": null,
     "scored": "2026-12-04",
     "notes": "Final day 2:46 PM: 0.44x total, QIB 0.92x (knock-out), NII 0.24x, retail 0.24x; GMP ~0.3% (₹0–0.3). Strength: scale (revenue ₹767→1,212 Cr FY24–26), JM/Avendus. Risk: PAT flat (₹94→96 Cr), ~34x P/E, Q1 FY27 margin 5%. Red flag: promoter Brainbees/FirstCry is the largest customer (~23–26% of revenue). Cash flow, peers, promoter holding estimated."
@@ -133,18 +133,18 @@ window.IPO_DATA = {
    {
     "ipo": "Gujarat Victory Forgings",
     "close": "2026-12-09",
-    "decision": "PRE-OPEN – rescore on close day",
-    "signal": null,
-    "final": null,
-    "preopen": 45,
-    "qib": null,
-    "nii": null,
-    "rii": null,
-    "gmp": 4.2,
+    "decision": "AVOID – watch after listing",
+    "signal": "WEAK",
+    "final": 56.5,
+    "preopen": 54.5,
+    "qib": 1.3,
+    "nii": 4.63,
+    "rii": 2.19,
+    "gmp": 0.7,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-02",
-    "notes": "₹142–152, ₹281.2 Cr (35% fresh, 65% promoter OFS), opens 7 Dec, anchor 4 Dec. Copper scrap recycler; PAT ₹6→20 Cr FY23–25, H1 FY26 ₹22 Cr; ~25x annualised H1 earnings, ~55x FY25. Thin 3–5% margins. Pre-open approximate (FY26 full-year figures, peers, cash flow not found). GMP not yet quoted."
+    "scored": "2026-12-09",
+    "notes": "Final day 2:53 PM (ipogyani): 2.46x total, QIB 1.30x (ipoguru 0.74x at 1:22 PM), NII 4.6x, retail 2.2x; GMP ~0.7% (₹1, ipoguru & ipomarket; was ₹7). Strength: PAT ₹9→50 Cr FY24–26, ~22.6x post-issue P/E vs Jain Resource 27.5x, D/E ~0.2. Risk: FY26 operating cash flow −₹33 Cr (receivables +228%), 65% promoter OFS, small LMs (Monarch, Nirbhay). No red flags. Revenue CAGR 2-yr; PAT CAGR from FY23 ₹6 Cr; post-issue promoter %, EV/EBITDA (P/E proxy), metal momentum estimated. Lists 14 Dec."
    },
    {
     "ipo": "Mehta Hitech Industries",
@@ -1561,36 +1561,36 @@ window.IPO_DATA = {
    {
     "ipo": "Yogiraj Powertech",
     "close": "2026-12-09",
-    "decision": "PRE-OPEN – rescore on close day",
-    "signal": null,
-    "final": null,
-    "preopen": 40,
-    "total": null,
-    "qib": null,
-    "nii": null,
-    "rii": null,
-    "gmp": 18.5,
+    "decision": "SKIP – knock-out",
+    "signal": "AVOID",
+    "final": 25.5,
+    "preopen": 31.5,
+    "total": 1.43,
+    "qib": 0,
+    "nii": 0.48,
+    "rii": 2.39,
+    "gmp": 7.4,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-02",
-    "notes": "NSE Emerge, fixed ₹81, ₹52.7 Cr fresh (working capital). ~22x post-issue P/E vs industry 16.8x; D/E ~1.5 pre-issue; top-5 customers 91%. Red flag likely: FY25 PAT tripled (₹2.7→8.1 Cr) on 6% revenue growth (−8 if confirmed). Latest financials only to Sep 2025."
+    "scored": "2026-12-09",
+    "notes": "Final day 1:20 PM (chittorgarh): 1.43x total (knock-out, below 2x), no QIB bids, NII 0.48x, retail 2.4x; GMP ~7% (₹6, ipoguru; down from ₹14–15). Strength: PAT ₹2.7→8.1 Cr FY24–25, promoter 70% post. Risk: revenue +6% only, ~22x P/E vs industry 16.8x, top-5 customers 91%. Red flag: FY25 profit tripled on 6% revenue growth (−8). CAGRs 1-yr (FY23/FY26 not found); ROCE, receivables, cash flow, mcap/sales estimated. Lists 14 Dec."
    },
    {
     "ipo": "Cloud Interiors",
     "close": "2026-12-09",
-    "decision": "PRE-OPEN – rescore on close day",
-    "signal": null,
-    "final": null,
-    "preopen": 44,
-    "total": null,
-    "qib": null,
-    "nii": null,
-    "rii": null,
-    "gmp": 0,
+    "decision": "SKIP",
+    "signal": "WEAK",
+    "final": 57.5,
+    "preopen": 42.5,
+    "total": 11.06,
+    "qib": 10,
+    "nii": 41.3,
+    "rii": 0.86,
+    "gmp": 7.6,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-02",
-    "notes": "BSE SME, ₹64–66, ₹43 Cr (~86% fresh; capex + working capital). ~15x post-issue EPS; ROCE ~32%. Data caveat: published FY25 PAT looks wrong (₹33 Cr on ₹33 Cr income); receivables, cash flow, peers, market maker not found. Lead manager Axial Capital."
+    "scored": "2026-12-09",
+    "notes": "Final day 1:06 PM (ipoguru): 11.1x total (far below 150x gate), QIB 10x, NII 41x, retail 0.86x; GMP ~7.6% (₹5, ipoguru & investorgain). Strength: PAT ₹1.1→8.5 Cr FY24–26, ~13x post-issue P/E, 17% PAT margin. Risk: retail barely subscribed, new lead manager Axial, promoter falls to 55%, D/E ~1x pre-issue (Q1 FY27 borrowings up). No red flags. CAGRs 2-yr; post-issue ROCE, receivables, cash flow, peer P/E and mcap/sales estimated. Lists 14 Dec."
    },
    {
     "ipo": "Shree Balajee Tapes & Packaging",
@@ -1612,19 +1612,19 @@ window.IPO_DATA = {
    {
     "ipo": "Shreyas Fabtech",
     "close": "2026-12-09",
-    "decision": "PRE-OPEN – rescore on close day",
-    "signal": null,
-    "final": null,
-    "preopen": 55,
-    "total": null,
-    "qib": null,
-    "nii": null,
-    "rii": null,
+    "decision": "SKIP",
+    "signal": "WEAK",
+    "final": 47,
+    "preopen": 47.5,
+    "total": 3.01,
+    "qib": 3.52,
+    "nii": 5.69,
+    "rii": 0.49,
     "gmp": 4.3,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-02",
-    "notes": "NSE Emerge, ₹66–70, ₹40.4 Cr, 100% fresh (mostly working capital). PAT ₹4.9→13.1 Cr FY24–26; ~11x post-issue P/E vs Sambhv ~25x; RoNW 41%. Risks: largest customer 58% (−3 flag), ₹19 Cr land bought from promoter (−3 flag), FY26 revenue fell 14%, 26% capacity use. Lead manager Gretex, MM Rikhav. Pre-open approximate; FY24–25 cash flow not found. GMP not yet quoted."
+    "scored": "2026-12-09",
+    "notes": "Final day: 3.0x total at 10:48 AM (ipoguru), categories from 8:17 AM — QIB 3.5x, NII 5.7x, retail 0.49x; no later update found. GMP ~4.3% (₹3, 3 trackers). Strength: PAT ₹4.9→13.1 Cr FY24–26, ~14x post-issue P/E vs Sambhv ~25x, D/E ~0.2 post. Risk: FY26 revenue fell 13%, weak retail demand. Red flags: largest customer 58% (−3), ₹19 Cr land bought from promoter (−3). CAGRs 2-yr; post-issue ROCE, receivables, cash flow, mcap/sales estimated. Lists 14 Dec."
    },
    {
     "ipo": "Mother Agri Food",
@@ -1676,6 +1676,23 @@ window.IPO_DATA = {
     "gain_3m": null,
     "scored": "2026-12-07",
     "notes": "BSE SME, opens 9 Dec. Fixed ₹81, ₹27.8 Cr, 100% fresh (mostly working capital). Revenue ₹68.8→22.4 Cr, PAT ₹4.3→2.0 Cr FY25–26; mcap ₹93 Cr ≈ 4x sales. Lead manager and market maker both Comfort Securities; promoter 70% post. Pre-open approximate (receivables, cash flow estimated). GMP nil."
+   },
+   {
+    "ipo": "Govindah Nutrition",
+    "close": "2026-12-15",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 39,
+    "total": null,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": 0,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-09",
+    "notes": "Opens 11 Dec (ipoguru; exchange BSE SME per ipoguru, NSE SME per chittorgarh DRHP — unverified). ₹169–178, ₹72.1 Cr, 100% fresh (₹30 Cr WC, ₹10 Cr debt, ₹5 Cr capex). Income ₹69→225 Cr, PAT ₹1.3→12.2 Cr FY23–26; ~16x post-issue P/E vs industry 44.5x; promoter 65% post. Risk: 5% PAT margin, D/E ~1.4 pre-issue, new lead manager Corpwis, small MM Giriraj. Pre-open approximate (receivables, cash flow, peers estimated). GMP nil."
    }
   ],
   "backtest": [
