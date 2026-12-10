@@ -1,5 +1,5 @@
 window.IPO_DATA = {
- "updated": "9 Dec 2026, 3:25 PM IST",
+ "updated": "10 Dec 2026, 3:20 PM IST",
  "mainboard": {
   "tracker": [
    {
@@ -61,7 +61,7 @@ window.IPO_DATA = {
     "nii": 62.93,
     "rii": 7.88,
     "gmp": 35,
-    "listing_gain": null,
+    "listing_gain": 43.84,
     "gain_3m": null,
     "scored": "2026-12-07",
     "notes": "Final day EOD: 81.8x total, QIB 226x, NII 63x, retail 7.9x; GMP ~35% (₹225–234, 3 trackers). Strength: huge QIB book, PAT ₹156→437 Cr FY24–26, 36% EBITDA margin, D/E 0.11. Risk: ~46x FY26 P/E (~59% above peer median), 100% OFS, FY26 cash flow 46% of EBITDA and H1 FY27 negative, Goa plant 89% of revenue with 3 USFDA observations. No red flags ticked; revenue CAGR is 2-yr, EV/EBITDA premium and pharma momentum estimated, anchor names not verified. Lists ~10 Dec."
@@ -149,34 +149,34 @@ window.IPO_DATA = {
    {
     "ipo": "Mehta Hitech Industries",
     "close": "2026-12-10",
-    "decision": "PRE-OPEN – rescore on close day",
-    "signal": null,
-    "final": null,
-    "preopen": 45,
-    "qib": null,
-    "nii": null,
-    "rii": null,
-    "gmp": 10.4,
+    "decision": "AVOID – watch after listing",
+    "signal": "WEAK",
+    "final": 59.5,
+    "preopen": 50.5,
+    "qib": 1.71,
+    "nii": 89.08,
+    "rii": 16.84,
+    "gmp": 9.4,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-03",
-    "notes": "Opens 8 Dec; price band not yet announced. 100% fresh (62 lakh shares; ₹70 Cr Sanand plant capex + ₹30 Cr WC). Laser/CNC machine maker; revenue ₹155→329 Cr FY23–26 but FY26 PAT fell 35% (₹18.5→12.0 Cr), EBITDA margin down. Lead manager Beeline. Pre-open approximate (valuation, cash flow unknown). GMP not yet quoted."
+    "scored": "2026-12-10",
+    "notes": "Final day ~2 PM (Kotak/Business Standard): 27.4x total (ipowatch 31.8x), QIB 1.71x, NII 89x, retail 16.8x; GMP ~9.4% (₹21–24, investorgain & ipowatch, down from ₹30). Strength: 100% fresh for Sanand capex, revenue ₹155→330 Cr FY23–26, D/E ~0.2 post. Risk: FY26 PAT fell 35% to ₹12 Cr (3.6% margin), ~48x FY26 post-issue P/E, weak QIB. No red flags. PAT CAGR 2-yr; post-issue ROCE, cash flow, EV/EBITDA (P/E proxy) estimated; capital-goods momentum from 1 Dec. Lists 15 Dec."
    },
    {
     "ipo": "Milestone Gears",
     "close": "2026-12-10",
-    "decision": "PRE-OPEN – rescore on close day",
-    "signal": null,
-    "final": null,
-    "preopen": 48,
-    "qib": null,
-    "nii": null,
-    "rii": null,
-    "gmp": 2.3,
+    "decision": "AVOID – watch after listing",
+    "signal": "WEAK",
+    "final": 59.5,
+    "preopen": 58.5,
+    "qib": 1.71,
+    "nii": 0.12,
+    "rii": 0.21,
+    "gmp": 1.4,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-04",
-    "notes": "Opens 8 Dec. ₹211–222, ₹975 Cr (₹800 Cr fresh: ₹375 Cr debt repayment + ₹318 Cr Baddi capex; ₹175 Cr OFS). Auto gears; revenue ₹536→734 Cr, PAT ₹6.7→33.5 Cr FY24–26. ~42x post-issue P/E; D/E 3.2x pre-issue falls to ~0.1x; 4.6% PAT margin; promoter 59.9% post. Strong lead managers (JM, Axis, Motilal). Pre-open approximate (cash flow, peers, anchors unknown). GMP not yet quoted."
+    "scored": "2026-12-10",
+    "notes": "Final day 2:14 PM (Upstox/NSE): 0.62x total, QIB 1.71x, NII 0.12x, retail 0.21x; GMP ~1.4% (₹1 investorgain, ₹5 ipowatch). Strength: marquee anchors (Kotak MF, ABSL, Invesco, insurers; ₹292 Cr), PAT ₹6.7→33.5 Cr FY24–26, debt falls to ~0.1x. Risk: NII/retail barely bid, 4.6% net margin, ~42x post-issue P/E, ₹375 Cr of fresh money repays debt. No red flags. CAGRs 2-yr; post-issue ROCE and EV/EBITDA discount estimated. Lists 15 Dec."
    },
    {
     "ipo": "InCred Holdings",
@@ -273,6 +273,22 @@ window.IPO_DATA = {
     "gain_3m": null,
     "scored": "2026-12-08",
     "notes": "Opens 11 Dec (close 15 Dec per investorgain, 16 Dec per Upstox). Upper band ₹127, ~₹1,330 Cr (~₹425 Cr fresh: marketing, R&D, ₹90 Cr debt). Fans/appliances; income ₹826→1,324 Cr FY24–26 but losses every year (FY26 −₹149 Cr); promoter only ~28% pre-issue. GMP ~17% (one tracker). Band, size and lot partly unverified."
+   },
+   {
+    "ipo": "Carlsberg India",
+    "close": "2026-12-16",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 46,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": null,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-10",
+    "notes": "Opens 14 Dec (ipowatch, NewsBytes). Price band not yet announced; ~₹6,500–6,700 Cr, ~$4 bn valuation. 100% OFS by South Asian Breweries (15%); promoter 85% post. Net revenue ₹2,962→3,892 Cr, PAT ₹321→535 Cr FY24–26; ROE ~25%, debt-free, 21% EBITDA margin vs UB ~9%. Implied P/E ~63–80x vs UB 73x. Strong LMs (Kotak, Citi, JPM). Pre-open approximate (band, cash flow, anchors unknown). GMP not yet quoted."
    }
   ],
   "backtest": [
@@ -1553,7 +1569,7 @@ window.IPO_DATA = {
     "nii": 15.62,
     "rii": 6.75,
     "gmp": 1.1,
-    "listing_gain": null,
+    "listing_gain": 6.67,
     "gain_3m": null,
     "scored": "2026-12-07",
     "notes": "Final day 3 PM: 7.6x total (investorgain later showed 9.65x), QIB 2.8x, NII 15.6x, retail 6.8x; GMP ~1% (₹1, 2 trackers). Strength: 100% fresh for refinery capex, revenue ₹80→310 Cr FY24–26. Risk: 1.6% net margin, Q1 FY27 annualised P/E ~30x, promoter ~59% post. No red flags; receivable days, cash flow, mcap/sales estimated; CAGRs are 2-yr. Lists ~10 Dec."
@@ -1629,19 +1645,19 @@ window.IPO_DATA = {
    {
     "ipo": "Mother Agri Food",
     "close": "2026-12-10",
-    "decision": "PRE-OPEN – rescore on close day",
-    "signal": null,
-    "final": null,
-    "preopen": 50,
-    "total": null,
-    "qib": null,
-    "nii": null,
-    "rii": null,
-    "gmp": null,
+    "decision": "SKIP – knock-out",
+    "signal": "AVOID",
+    "final": 54.5,
+    "preopen": 51,
+    "total": 1.94,
+    "qib": 1.3,
+    "nii": 2.57,
+    "rii": 1.25,
+    "gmp": 0,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-04",
-    "notes": "BSE SME, opens 8 Dec. ₹40–42, ₹26.6 Cr, 100% fresh (capex ₹12.4 Cr + WC). Revenue ₹88→154 Cr, PAT ₹4.5→7.1 Cr FY24–26; ~9.9x post-issue P/E; promoter 70% post. Risk: 4.6% PAT margin, lead manager Finshore, small market maker. Pre-open approximate (receivables, cash flow, peers estimated). GMP not yet quoted."
+    "scored": "2026-12-10",
+    "notes": "Final day: 1.94x total (investorgain; Kotak 1.62x) — knock-out, below 2x; QIB 1.3x, NII 2.6x, individual 1.25x; GMP nil (investorgain, alphave). Strength: revenue ₹67→154 Cr, PAT ₹1.2→7.1 Cr FY23–26, ~12x post-issue P/E, 100% fresh. Risk: thin demand, 4.6% PAT margin, Finshore lead manager. Red flag: total below 2x. Receivable days, cash flow, post-issue ROCE/D/E, peer valuation estimated. Lists ~15 Dec."
    },
    {
     "ipo": "Aditya Creative Ornaments",
@@ -1693,6 +1709,57 @@ window.IPO_DATA = {
     "gain_3m": null,
     "scored": "2026-12-09",
     "notes": "Opens 11 Dec (ipoguru; exchange BSE SME per ipoguru, NSE SME per chittorgarh DRHP — unverified). ₹169–178, ₹72.1 Cr, 100% fresh (₹30 Cr WC, ₹10 Cr debt, ₹5 Cr capex). Income ₹69→225 Cr, PAT ₹1.3→12.2 Cr FY23–26; ~16x post-issue P/E vs industry 44.5x; promoter 65% post. Risk: 5% PAT margin, D/E ~1.4 pre-issue, new lead manager Corpwis, small MM Giriraj. Pre-open approximate (receivables, cash flow, peers estimated). GMP nil."
+   },
+   {
+    "ipo": "Dasra Healthcare",
+    "close": "2026-12-17",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 36,
+    "total": null,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": 0,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-10",
+    "notes": "NSE Emerge, opens 15 Dec. ₹184–194, ₹72.75 Cr, 100% fresh (₹21 Cr debt repayment, ₹18 Cr equipment/renovation, ₹6 Cr WC). Single 150-bed hospital in Bhilwara; FY25 income ₹51 Cr, PAT ₹11.3 Cr; ~19.6x post-issue P/E vs SME hospital peers ~11x. Risk: one-hospital concentration, premises leased from promoter, D/E ~1.2x pre-issue. LM Mark Corporate; promoter 67% post. Pre-open approximate (one year of financials found; growth, receivables, cash flow estimated). GMP nil."
+   },
+   {
+    "ipo": "Alps Digital Devices",
+    "close": "2026-12-17",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 51,
+    "total": null,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": 0,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-10",
+    "notes": "NSE Emerge, opens 15 Dec. ₹112–118, ₹56.75 Cr, 100% fresh (₹43.5 Cr working capital). Electronics distributor; revenue ₹587→1,161 Cr, PAT ₹6.6→16.5 Cr FY24–26 (H1 FY27 PAT ₹18.6 Cr); ~12.7x post-issue P/E vs peers 15.7–17x; promoter 73% post. Risk: ~2% EBITDA margin, reliance on one principal, working-capital heavy; market maker Hem Finlease linked to LM Hem Securities. Pre-open approximate (receivables, cash flow, ROCE estimated). GMP nil."
+   },
+   {
+    "ipo": "Meta Tech Ventures",
+    "close": "2026-12-17",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 48,
+    "total": null,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": 0,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-10",
+    "notes": "BSE SME, opens 15 Dec. Fixed ₹77, ₹16.2 Cr (₹13 Cr fresh, mostly capex; ₹3.2 Cr OFS). Messaging/AI services; income ₹5.7→15.1 Cr, PAT ₹0.1→4.2 Cr FY24–26; CFO ~84% of EBITDA; ~14.7x post-issue P/E; mcap ~4x sales; promoter 65% post. Risk: tiny issue, short history, platform dependence, LM Finshore. Pre-open approximate (debt, receivables estimated). GMP nil."
    }
   ],
   "backtest": [
