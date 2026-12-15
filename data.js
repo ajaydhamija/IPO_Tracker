@@ -1,5 +1,5 @@
 window.IPO_DATA = {
- "updated": "14 Dec 2026, 3:30 PM IST",
+ "updated": "15 Dec 2026, 3:20 PM IST",
  "mainboard": {
   "tracker": [
    {
@@ -157,7 +157,7 @@ window.IPO_DATA = {
     "nii": 89.08,
     "rii": 16.84,
     "gmp": 9.4,
-    "listing_gain": null,
+    "listing_gain": 12.5,
     "gain_3m": null,
     "scored": "2026-12-10",
     "notes": "Final day ~2 PM (Kotak/Business Standard): 27.4x total (ipowatch 31.8x), QIB 1.71x, NII 89x, retail 16.8x; GMP ~9.4% (₹21–24, investorgain & ipowatch, down from ₹30). Strength: 100% fresh for Sanand capex, revenue ₹155→330 Cr FY23–26, D/E ~0.2 post. Risk: FY26 PAT fell 35% to ₹12 Cr (3.6% margin), ~48x FY26 post-issue P/E, weak QIB. No red flags. PAT CAGR 2-yr; post-issue ROCE, cash flow, EV/EBITDA (P/E proxy) estimated; capital-goods momentum from 1 Dec. Lists 15 Dec."
@@ -173,7 +173,7 @@ window.IPO_DATA = {
     "nii": 0.12,
     "rii": 0.21,
     "gmp": 1.4,
-    "listing_gain": null,
+    "listing_gain": 2.25,
     "gain_3m": null,
     "scored": "2026-12-10",
     "notes": "Final day 2:14 PM (Upstox/NSE): 0.62x total, QIB 1.71x, NII 0.12x, retail 0.21x; GMP ~1.4% (₹1 investorgain, ₹5 ipowatch). Strength: marquee anchors (Kotak MF, ABSL, Invesco, insurers; ₹292 Cr), PAT ₹6.7→33.5 Cr FY24–26, debt falls to ~0.1x. Risk: NII/retail barely bid, 4.6% net margin, ~42x post-issue P/E, ₹375 Cr of fresh money repays debt. No red flags. CAGRs 2-yr; post-issue ROCE and EV/EBITDA discount estimated. Lists 15 Dec."
@@ -245,34 +245,34 @@ window.IPO_DATA = {
    {
     "ipo": "Oravel Stays (OYO / PRISM)",
     "close": "2026-12-15",
-    "decision": "PRE-OPEN – rescore on close day",
-    "signal": null,
-    "final": null,
-    "preopen": 58,
-    "qib": null,
-    "nii": null,
-    "rii": null,
-    "gmp": 4.2,
+    "decision": "SKIP",
+    "signal": "WEAK",
+    "final": 45.5,
+    "preopen": 49,
+    "qib": 1.36,
+    "nii": 0.97,
+    "rii": 2.16,
+    "gmp": 0.38,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-08",
-    "notes": "Opens 11 Dec. ₹12–13, ~₹3,350 Cr 100% fresh (~₹2,513 Cr to repay Singapore sub's debt) — issue size not fully reconciled across sources. Income ₹5,542→9,698 Cr, PAT ₹230→994 Cr FY24–26; ~16x post-issue P/E, RoNW 15%, D/E 1.7 pre-issue. Risk: FY26 profit jump needs checking for one-offs; no close listed peer. Strong LMs. Pre-open approximate (cash flow, post-issue promoter %, anchors unknown); GMP one tracker."
+    "scored": "2026-12-15",
+    "notes": "Final day 2:22 PM (ipoguru; arthneeti 2 PM lower: QIB 0.89x, total 0.87x): 1.40x total, QIB 1.36x, NII 0.97x, retail 2.16x; GMP ~0.4% (₹0.05 ipoguru 2:24 PM, falling from ₹0.95; ipowatch ₹0.5 and gmpipowatch ₹0.45 are stale). If final QIB slips below 1x it becomes SKIP – knock-out. Strength: revenue ₹5,389→9,358 Cr FY24–26, CFO ~74% of EBITDA, ~11x EV/EBITDA, marquee anchors (LIC, GIC, Khazanah, ₹1,507 Cr), strong LMs. Risk: ~68% of FY26 PAT is a deferred-tax credit (ex-credit P/E ~72x), ₹8,476 Cr debt, 84% overseas revenue, Zostel claim on ~7% of shares. Red flag: RA Co (promoter vehicle) capital pledged (−5). PAT CAGR, P/E premium and PEG use profit ex-tax credit; post-issue ROE, promoter % (RA Co 20.08% only, diluted), sector momentum estimated; CAGRs 2-yr. Lists 18 Dec."
    },
    {
     "ipo": "Atomberg Technologies",
     "close": "2026-12-15",
-    "decision": "PRE-OPEN – leaning SKIP (loss-making, pre-open below 35)",
-    "signal": null,
-    "final": null,
-    "preopen": 25,
-    "qib": null,
-    "nii": null,
-    "rii": null,
-    "gmp": 17.3,
+    "decision": "SKIP – weak fundamentals/valuation",
+    "signal": "WEAK",
+    "final": 36.5,
+    "preopen": 26.5,
+    "qib": 3.76,
+    "nii": 101.87,
+    "rii": 58.44,
+    "gmp": 42.5,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-08",
-    "notes": "Opens 11 Dec (close 15 Dec per investorgain, 16 Dec per Upstox). Upper band ₹127, ~₹1,330 Cr (~₹425 Cr fresh: marketing, R&D, ₹90 Cr debt). Fans/appliances; income ₹826→1,324 Cr FY24–26 but losses every year (FY26 −₹149 Cr); promoter only ~28% pre-issue. GMP ~17% (one tracker). Band, size and lot partly unverified."
+    "scored": "2026-12-15",
+    "notes": "Final day 1:22 PM (ipoguru; chittorgarh 9:14 AM QIB 1.08x): 40.3x total, QIB 3.76x, NII 102x, retail 58x; GMP ~42.5% (₹52 investorgain 2:02 PM, ₹56 ipoguru; peak ₹65). If final QIB closes ≥10x the signal flips to HIGH, but the decision stays SKIP (pre-open 26.5 < 35). Strength: fan leader, revenue ₹797→1,294 Cr FY24–26, marquee anchors (Fidelity, SBI, HDFC, Nippon, T. Rowe), strong LMs (ICICI Sec, Avendus, IIFL). Risk: losses every year (FY26 −₹149 Cr; H1 FY27 profit only from a ₹93 Cr one-off), ~5.4x FY26 sales vs profitable peers ~2.5x, 68% OFS, promoter 26% post, covenant breaches on ~52% of borrowings. Red flag: operating cash flow negative FY24 & FY26 (−8). Revenue CAGR 2-yr; peer EV/Sales and sector momentum estimated; VIX/Nifty trend as of 14 Dec. Lists 18 Dec."
    },
    {
     "ipo": "Carlsberg India",
@@ -369,6 +369,22 @@ window.IPO_DATA = {
     "gain_3m": null,
     "scored": "2026-12-14",
     "notes": "Opens 17 Dec (groww, ipoguru, aliceblue). ₹774–819, ₹306.7 Cr (₹100.7 Cr fresh for WC/debt; ₹206 Cr OFS = 67%). Financials conflict across sources but all show FY26 PAT falling sharply (₹52→16 Cr consolidated per groww); ~78x FY26 P/E vs Jupiter Wagons 49x, Kalyani Cast-Tech 41x. Small LMs (Cumulative Capital, Shannon). GMP ₹17–18 (~2.2%, investorgain/ipowatch). Pre-open approximate."
+   },
+   {
+    "ipo": "Anjali Labtech",
+    "close": "2026-12-22",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 56.5,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": 44.5,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-15",
+    "notes": "Opens 18 Dec (kotakneo, chanakyanipothi). ₹512–539, ₹1,100 Cr (₹925 Cr fresh: ₹515 Cr MPCVD machines/captive capacity, ₹74 Cr Surat office, ₹75 Cr debt; OFS cut to ₹175 Cr); ~₹9,010 Cr valuation. Lab-grown diamond tech; revenue ₹223→616 Cr, PAT ₹90→201 Cr FY24–26; 33% net margin, ROE 48% pre-issue, D/E 0.27; ~45x FY26 P/E. Risk: polished diamond realisation per carat roughly halved in FY26, top-10 customers 59%, no close listed peer. Strong LMs (IIFL, Axis). Pre-open approximate (peer P/E & EV/EBITDA, post-issue ROE/promoter %, anchors unknown). GMP ₹240 (~45%, ipoguru only)."
    }
   ],
   "backtest": [
@@ -1734,7 +1750,7 @@ window.IPO_DATA = {
     "nii": 2.57,
     "rii": 1.25,
     "gmp": 0,
-    "listing_gain": null,
+    "listing_gain": 7.14,
     "gain_3m": null,
     "scored": "2026-12-10",
     "notes": "Final day: 1.94x total (investorgain; Kotak 1.62x) — knock-out, below 2x; QIB 1.3x, NII 2.6x, individual 1.25x; GMP nil (investorgain, alphave). Strength: revenue ₹67→154 Cr, PAT ₹1.2→7.1 Cr FY23–26, ~12x post-issue P/E, 100% fresh. Risk: thin demand, 4.6% PAT margin, Finshore lead manager. Red flag: total below 2x. Receivable days, cash flow, post-issue ROCE/D/E, peer valuation estimated. Lists ~15 Dec."
@@ -1776,19 +1792,19 @@ window.IPO_DATA = {
    {
     "ipo": "Govindah Nutrition",
     "close": "2026-12-15",
-    "decision": "PRE-OPEN – rescore on close day",
-    "signal": null,
-    "final": null,
-    "preopen": 39,
-    "total": null,
-    "qib": null,
-    "nii": null,
-    "rii": null,
-    "gmp": 0,
+    "decision": "SKIP – knock-out",
+    "signal": "AVOID",
+    "final": 48.5,
+    "preopen": 45,
+    "total": 1.88,
+    "qib": 2.88,
+    "nii": 2.23,
+    "rii": 1.74,
+    "gmp": 0.56,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-09",
-    "notes": "Opens 11 Dec (ipoguru; exchange BSE SME per ipoguru, NSE SME per chittorgarh DRHP — unverified). ₹169–178, ₹72.1 Cr, 100% fresh (₹30 Cr WC, ₹10 Cr debt, ₹5 Cr capex). Income ₹69→225 Cr, PAT ₹1.3→12.2 Cr FY23–26; ~16x post-issue P/E vs industry 44.5x; promoter 65% post. Risk: 5% PAT margin, D/E ~1.4 pre-issue, new lead manager Corpwis, small MM Giriraj. Pre-open approximate (receivables, cash flow, peers estimated). GMP nil."
+    "scored": "2026-12-15",
+    "notes": "Final day 2:00 PM (ipoguru; ipogyani 2:50 PM 1.72x total, NII 1.0x, retail 1.62x): 1.88x total — knock-out, below 2x; QIB 2.88x (flat all 3 days, may be stale), NII 2.2x, individual 1.7x; GMP ~0.6% (₹1 ipoguru; nil elsewhere). Strength: income ₹69→225 Cr, PAT ₹1.3→12.2 Cr FY23–26, ~16x post-issue P/E vs industry 44.5x, 100% fresh. Risk: thin demand, 5% PAT margin, D/E ~1.8x pre-issue, new LM Corpwis. Red flag: total below 2x. Exchange NSE Emerge per chittorgarh (ipoguru says BSE); receivable days, cash flow, post-issue ROCE/D/E, mcap/sales estimated."
    },
    {
     "ipo": "Dasra Healthcare",
@@ -1874,6 +1890,23 @@ window.IPO_DATA = {
     "gain_3m": null,
     "scored": "2026-12-14",
     "notes": "NSE Emerge, opens 17 Dec (ipowatch, finology, ipoguru). ₹114–120, ₹70 Cr, 100% fresh (~₹50 Cr debt repayment). Textiles; revenue ₹118→140 Cr, PAT ₹7.4→14.1 Cr FY24–26; RoE 27%, ROCE 17%; ~12x P/E vs peer avg ~20x; receivables 74 days; D/E 1.25x pre-issue, ~0.2x post (est). Risk: slow revenue growth (~9%), LM Indorient, small MM Allwin. RHP figures from one source (multibagg). Pre-open approximate (cash flow, post-issue promoter %, mcap/sales estimated). GMP ₹0."
+   },
+   {
+    "ipo": "Apar Advertisers",
+    "close": "2026-12-22",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 51,
+    "total": null,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": 0,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-15",
+    "notes": "BSE SME, opens 18 Dec (investorgain, ipowatch). ₹71–75, ₹18.74 Cr (₹17.84 Cr fresh, mainly converting billboards to digital). Outdoor advertising; income ₹42.7→61.6 Cr, PAT ₹2.8→7.1 Cr FY24–26 (FY26 PAT +93% on +17% revenue); ROE 55%, D/E ~0.02; ~10x post-issue P/E; promoter ~73% post (est). Risk: tiny issue (<₹25 Cr), LM Pune E-Stock Broking, market maker not named. Pre-open approximate (receivables, cash flow, peer valuation estimated). GMP ₹0."
    }
   ],
   "backtest": [
