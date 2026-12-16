@@ -1,5 +1,5 @@
 window.IPO_DATA = {
- "updated": "15 Dec 2026, 3:20 PM IST",
+ "updated": "16 Dec 2026, 3:15 PM IST",
  "mainboard": {
   "tracker": [
    {
@@ -189,7 +189,7 @@ window.IPO_DATA = {
     "nii": 0.35,
     "rii": 0.24,
     "gmp": 0.5,
-    "listing_gain": null,
+    "listing_gain": -0.15,
     "gain_3m": null,
     "scored": "2026-12-11",
     "notes": "Final day 1:26 PM (ipoguru; inc42 12:48 PM similar): 1.20x total, QIB 3.64x, NII 0.35x, retail 0.24x; GMP ~0.5% (₹0 investorgain/goodreturns, ₹2 ipowatch 10 Dec; ipoguru not quoting). Strength: income ₹1,273→2,550 Cr FY24–26, ~21x post-issue P/E vs peer median ~26x, ~2x P/B, marquee anchors (SBI MF, GPFG, ADIA). Risk: RoE ~10%, PAT margin 24%→16%, 77% unsecured loans, promoter ~19% post, 50% OFS. Red flag: subsidiaries' litigation ₹1,024 Cr (~24% of NW, −5). CAGRs 2-yr; cash conversion (lender) and peer P/B estimated."
@@ -205,7 +205,7 @@ window.IPO_DATA = {
     "nii": 0.24,
     "rii": 0.1,
     "gmp": 0,
-    "listing_gain": null,
+    "listing_gain": -7.41,
     "gain_3m": null,
     "scored": "2026-12-11",
     "notes": "Final day 1:26 PM (ipoguru): 0.53x total (investorgain 0.63x at 2 PM), QIB 1.52x (Kotak earlier 0.98x), NII 0.24x, retail 0.10x; GMP ₹0 (investorgain 2 PM, down from ₹7; ipoguru not quoting). Strength: income ₹1,117→1,849 Cr FY24–26, ~1.4x post-issue P/B, 76% fresh, MF anchors (ICICI Pru SC, Axis SC). Risk: ~16.7x post-issue P/E vs peer median ~13.4x, RoNW ~11%, Stage-3 rising (1.8%→2.5%), D/E 2.7x, no promoter. Issue undersubscribed overall. No red flags. CAGRs 2-yr; cash conversion (lender) and peer P/B estimated."
@@ -1767,7 +1767,7 @@ window.IPO_DATA = {
     "nii": 1.01,
     "rii": 0.56,
     "gmp": 1.2,
-    "listing_gain": null,
+    "listing_gain": -0.09,
     "gain_3m": null,
     "scored": "2026-12-11",
     "notes": "Final day: 1.11x total at 2:02 PM (investorgain) — knock-out, below 2x; categories at 12:55 PM (chittorgarh): QIB 2.15x, NII 1.01x, individual 0.56x. GMP ~1.2% (₹0.5 investorgain, ₹2 ipoguru). Strength: revenue ₹58→157 Cr, PAT ₹2.5→12.7 Cr FY24–26, ~15x post-issue P/E vs jeweller peers ~22x, promoter 69% post. Risk: borrowings ₹3→32 Cr as revenue doubled (working-capital heavy), new-ish LM SVK Finvalue. Red flag: total below 2x. Receivable days, cash flow, post-issue ROCE and mcap/sales estimated; CAGRs 2-yr. Lists 16 Dec."
@@ -1784,7 +1784,7 @@ window.IPO_DATA = {
     "nii": 0.06,
     "rii": 0.55,
     "gmp": 13.6,
-    "listing_gain": null,
+    "listing_gain": -2.47,
     "gain_3m": null,
     "scored": "2026-12-11",
     "notes": "Final day 10:12 AM (ipoji/BSE; ipoguru 0.24x at 8:15): 0.31x total — knock-out, QIB ~0.06x, NII 0.06x, individual 0.55x; no later update found. GMP ₹11 (~13.6%, ipoguru/ipomarket only — looks unreliable given demand). Strength: 100% fresh, promoter 70% post, low debt. Risk: revenue ₹68.8→22.4 Cr and PAT ₹4.3→2.0 Cr FY25–26, ~46x FY26 P/E, ~4x mcap/sales; LM and MM both Comfort Securities. Red flag: total below 2x. Receivable days, cash flow, peer P/E and mcap/sales estimated; CAGRs from FY23 standalone."
@@ -1907,6 +1907,40 @@ window.IPO_DATA = {
     "gain_3m": null,
     "scored": "2026-12-15",
     "notes": "BSE SME, opens 18 Dec (investorgain, ipowatch). ₹71–75, ₹18.74 Cr (₹17.84 Cr fresh, mainly converting billboards to digital). Outdoor advertising; income ₹42.7→61.6 Cr, PAT ₹2.8→7.1 Cr FY24–26 (FY26 PAT +93% on +17% revenue); ROE 55%, D/E ~0.02; ~10x post-issue P/E; promoter ~73% post (est). Risk: tiny issue (<₹25 Cr), LM Pune E-Stock Broking, market maker not named. Pre-open approximate (receivables, cash flow, peer valuation estimated). GMP ₹0."
+   },
+   {
+    "ipo": "Ecofuel Systems (India)",
+    "close": "2026-12-23",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 41,
+    "total": null,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": 0,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-16",
+    "notes": "NSE Emerge, opens 21 Dec (chanakyanipothi, indiaipo, ipowatch). ₹102–108, ₹64.83 Cr, 100% fresh (₹29.5 Cr working capital incl. subsidiary, ₹13 Cr vehicles/development). Auto LPG/CNG conversion systems; revenue ₹47→81 Cr, PAT ₹1.8→12.2 Cr FY23–25 (DRHP; FY26 not found); ~19x FY25 post-issue P/E, no listed peer; promoter ~71% post. Risk: operating cash flow negative all 3 years (red flag −6 on close day), top-10 customers 60%, LOVATO distribution pact expires 31 Dec 2026. LM Arihant Capital, MM not named. Pre-open approximate (ROCE, receivables, D/E, peer valuation, SME trend/VIX from 15 Dec estimated). GMP ₹0 (ipowatch)."
+   },
+   {
+    "ipo": "Neptune Holidays",
+    "close": "2026-12-23",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 43.5,
+    "total": null,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": null,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-16",
+    "notes": "BSE SME, opens 21 Dec (chanakyanipothi, multibagg, indiaipo). ₹68–72, ₹33.18 Cr (₹26.68 Cr fresh mainly to repay company/subsidiary debt; ₹6.5 Cr OFS). Travel services; revenue ₹66→123 Cr, PAT ₹4.3→8.1→6.1 Cr FY23–25, H1 FY26 PAT ₹2.0 Cr; ~19x FY25 post-issue P/E (~29x H1 annualised); promoter ~72% post. Risk: falling margins and PAT, cash conversion ~30%, H1 FY26 CFO negative, new LM Smart Horizon. Pre-open approximate (ROCE, receivables, peer P/E, SME trend/VIX estimated; FY26 figures not found). GMP not yet quoted."
    }
   ],
   "backtest": [
