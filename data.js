@@ -1,5 +1,5 @@
 window.IPO_DATA = {
- "updated": "22 Dec 2026, 8:57 PM IST",
+ "updated": "23 Dec 2026, 2:57 PM IST",
  "mainboard": {
   "tracker": [
    {
@@ -301,7 +301,7 @@ window.IPO_DATA = {
     "nii": 0.42,
     "rii": 0.39,
     "gmp": 1.5,
-    "listing_gain": null,
+    "listing_gain": 1.82,
     "gain_3m": null,
     "scored": "2026-12-18",
     "notes": "Final day 12:45 PM (Upstox/NSE; NewsBytes 2:01 PM 1.02x total): 1.01x total, QIB 2.53x, NII 0.42x, retail 0.39x; GMP ~1.5% (₹1 ipoguru & alphave, ₹3 ipotrack). Strength: income ₹2,465→4,189 Cr, PAT ₹345→649 Cr FY24–26, ~16x FY26 post-issue P/E vs peer median ~21x, GS3 1.37%, marquee anchors (SBI MF, ICICI Pru MF, IFC; ₹631 Cr), strong LMs. Risk: thin NII/retail demand, MFI sector stress, post-issue RoE ~11%, D/E ~3.5x. No red flags. CAGRs 2-yr; peer margins, P/B premium, cash conversion (lender) and sector momentum estimated. Lists 23 Dec."
@@ -317,7 +317,7 @@ window.IPO_DATA = {
     "nii": 8.36,
     "rii": 4.12,
     "gmp": 8.3,
-    "listing_gain": null,
+    "listing_gain": -1.39,
     "gain_3m": null,
     "scored": "2026-12-18",
     "notes": "Final day 1:51 PM (chittorgarh; NewsBytes 2:01 PM 3.81x): 4.34x total, QIB 1.69x, NII 8.4x, retail 4.1x; GMP ~8.3% (₹6 ipoguru/alphave/gmptoday median, range ₹3–6, down from ₹9.5). Strength: promoter 79% post, 60% fresh for captive power/CBG capex and ₹60 Cr debt cut, ~9.8% net margin. Risk: flat growth (revenue +8.5%, PAT +7% CAGR; FY26 PAT −2%), ~20x FY26 P/E and ~15x EV/EBITDA vs paper peers ~13x/8x, borrowings ₹205→501 Cr in FY26, weak QIB, LM Pantomath. No red flags. CAGRs 2-yr; post-issue ROCE, peer P/E & EV/EBITDA, cash flow and sector momentum estimated. Lists 23 Dec."
@@ -2007,36 +2007,36 @@ window.IPO_DATA = {
    {
     "ipo": "Ecofuel Systems (India)",
     "close": "2026-12-23",
-    "decision": "PRE-OPEN – rescore on close day",
-    "signal": null,
-    "final": null,
-    "preopen": 41,
-    "total": null,
-    "qib": null,
-    "nii": null,
-    "rii": null,
-    "gmp": 0,
+    "decision": "SKIP",
+    "signal": "WEAK",
+    "final": 45.5,
+    "preopen": 40.5,
+    "total": 2.89,
+    "qib": 4.35,
+    "nii": 2.49,
+    "rii": 3.09,
+    "gmp": 13.9,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-16",
-    "notes": "NSE Emerge, opens 21 Dec (chanakyanipothi, indiaipo, ipowatch). ₹102–108, ₹64.83 Cr, 100% fresh (₹29.5 Cr working capital incl. subsidiary, ₹13 Cr vehicles/development). Auto LPG/CNG conversion systems; revenue ₹47→81 Cr, PAT ₹1.8→12.2 Cr FY23–25 (DRHP; FY26 not found); ~19x FY25 post-issue P/E, no listed peer; promoter ~71% post. Risk: operating cash flow negative all 3 years (red flag −6 on close day), top-10 customers 60%, LOVATO distribution pact expires 31 Dec 2026. LM Arihant Capital, MM not named. Pre-open approximate (ROCE, receivables, D/E, peer valuation, SME trend/VIX from 15 Dec estimated). GMP ₹0 (ipowatch)."
+    "scored": "2026-12-23",
+    "notes": "Final day 2:48 PM (ipo360; alphave 1:14 PM 2.02x): 2.89x total (far below 150x gate), QIB 4.35x (unchanged since day 2), NII 2.5x, individual 3.1x; GMP ~14% (₹17 alphave/gmptoday, ₹13 ipo360/ipogyani, down from ₹23). Strength: revenue ₹76→95 Cr, PAT ₹7.4→12.4 Cr FY24–26, 13% net margin, ~19x post-issue P/E, 100% fresh, promoter 71% post. Risk: receivables ~249 days of sales, FY26 operating cash flow −₹13.6 Cr (FY24–26 total negative), FY26 PAT flat, Landi Renzo distribution pact expires 31 Dec 2026. Red flag: inventory +83% vs revenue +17% in FY26 (−4). MM Nikunj Stock Brokers, LM Arihant Capital (few recent SME issues). CAGRs 2-yr; no listed peer — P/E compared with Nifty SME Emerge ~21.9x; post-issue ROCE, mcap/sales estimated; SME trend mixed, taken as sideways. Lists 29 Dec."
    },
    {
     "ipo": "Neptune Holidays",
     "close": "2026-12-23",
-    "decision": "PRE-OPEN – rescore on close day",
-    "signal": null,
-    "final": null,
-    "preopen": 43.5,
-    "total": null,
-    "qib": null,
-    "nii": null,
-    "rii": null,
-    "gmp": null,
+    "decision": "SKIP – knock-out",
+    "signal": "AVOID",
+    "final": 29.5,
+    "preopen": 29,
+    "total": 0.93,
+    "qib": 2.46,
+    "nii": 3.3,
+    "rii": 0.11,
+    "gmp": 0,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-16",
-    "notes": "BSE SME, opens 21 Dec (chanakyanipothi, multibagg, indiaipo). ₹68–72, ₹33.18 Cr (₹26.68 Cr fresh mainly to repay company/subsidiary debt; ₹6.5 Cr OFS). Travel services; revenue ₹66→123 Cr, PAT ₹4.3→8.1→6.1 Cr FY23–25, H1 FY26 PAT ₹2.0 Cr; ~19x FY25 post-issue P/E (~29x H1 annualised); promoter ~72% post. Risk: falling margins and PAT, cash conversion ~30%, H1 FY26 CFO negative, new LM Smart Horizon. Pre-open approximate (ROCE, receivables, peer P/E, SME trend/VIX estimated; FY26 figures not found). GMP not yet quoted."
+    "scored": "2026-12-23",
+    "notes": "Final day 2:48 PM (ipo360; alphave 1:12 PM 0.54x): 0.93x total — knock-out, below 2x; QIB 2.46x, NII 3.3x, individual 0.11x; GMP ₹0 (ipotrack, ipo360). Strength: very low receivables (~12 days), Q1 FY27 PAT ₹4.9 Cr, promoter ~72% post. Risk: FY26 PAT collapsed to ₹1.0 Cr (₹8.1 Cr FY24, ₹6.1 Cr FY25), ~123x FY26 post-issue P/E vs Thomas Cook ~29x, borrowings ₹20.5→37.3 Cr in Q1 FY27, retail absent. Red flags: total below 2x; loans to promoter company Neptune Leisure & Holidays ~73% of Q1 FY27 revenue (−3). Also fails the pre-open floor (29 < 32). MMs Torus Financial & Shreni Shares, LM Smart Horizon. CAGRs 2-yr; post-issue ROCE/D/E, mcap/sales vs peers estimated; SME trend mixed, taken as sideways. Lists 29 Dec."
    },
    {
     "ipo": "Maharaja Polyfab",
