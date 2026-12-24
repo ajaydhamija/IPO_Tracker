@@ -1,5 +1,5 @@
 window.IPO_DATA = {
- "updated": "23 Dec 2026, 2:57 PM IST",
+ "updated": "24 Dec 2026, 3:04 PM IST",
  "mainboard": {
   "tracker": [
    {
@@ -285,7 +285,7 @@ window.IPO_DATA = {
     "nii": 29.85,
     "rii": 5.26,
     "gmp": 20.8,
-    "listing_gain": null,
+    "listing_gain": 19.76,
     "gain_3m": null,
     "scored": "2026-12-21",
     "notes": "Final day 1:22 PM (ipoguru; BusinessToday 12:30 PM QIB 1.29x): 10.8x total, QIB 6.23x, NII 29.9x, retail 5.3x; GMP ~20.8% (₹91 ipoguru, ₹86 alphave). QIB below the 10x gate but rising fast — if final QIB closes ≥10x the sheet flips to APPLY – hold candidate (~74.5, GOOD). Strength: PAT ₹321→535 Cr FY24–26, ~46x post-issue P/E vs alcobev peers ~73x, debt-free, marquee anchors (ADIA, T. Rowe, SBI Life, ABSL, Mirae; ₹1,102 Cr), strong LMs. Risk: 100% OFS (₹3,673 Cr) by promoter, net revenue growth only ~15%. No red flags. CAGRs 2-yr; peer P/E, EV/EBITDA, cash conversion (one-year CFO ₹717 Cr), sector momentum and Nifty trend estimated. Lists 24 Dec."
@@ -333,7 +333,7 @@ window.IPO_DATA = {
     "nii": 5.97,
     "rii": 1.66,
     "gmp": 3.9,
-    "listing_gain": null,
+    "listing_gain": 8.5,
     "gain_3m": null,
     "scored": "2026-12-21",
     "notes": "Final day 1:22 PM (ipoguru; investorgain 10:30 AM 1.69x): 4.02x total, QIB 6.68x, NII 6.0x, retail 1.7x; GMP ~3.9% (₹7 ipoguru, ₹6 alphave/ipomaster, ₹5 weestox). Strength: income ₹1,497→2,211 Cr, PAT ₹16→45 Cr FY24–26, ~23x post-issue P/E vs sector ~30x, promoter ~70% post. Risk: 2% PAT margin distributor, D/E ~0.7x post, low GMP, small LMs (SMC, Marwadi Chandarana); anchors not found. No red flags. CAGRs 2-yr; post-issue ROE, cash conversion, EV/EBITDA, sector momentum estimated. Lists 24 Dec."
@@ -349,7 +349,7 @@ window.IPO_DATA = {
     "nii": 0.84,
     "rii": 0.22,
     "gmp": 0.9,
-    "listing_gain": null,
+    "listing_gain": -10.45,
     "gain_3m": null,
     "scored": "2026-12-21",
     "notes": "Final day 2:19 PM (Upstox/NSE; ipoguru 1:22 PM QIB 0.33x, total 0.32x): 0.63x total, QIB 1.22x, NII 0.84x, retail 0.22x — issue undersubscribed; GMP ~0.9% (₹7.5 ipoguru, ₹0 alphave & ipomaster). Strength: 60% fresh for resort projects, ~45% EBITDA margin, debt near nil post-issue, promoter ~77% post, strong LMs (Equirus, Motilal). Risk: FY26 PAT flat (~₹22 Cr), ~70x+ post-issue P/E, post-issue ROCE ~9%; QIB just above 1x — if it slips below, SKIP – knock-out. No red flags. CAGRs 2-yr; P/E premium, EV/EBITDA, cash conversion, post-issue promoter %, sector momentum estimated (share count from DRHP); anchors not found. Lists 24 Dec."
@@ -365,7 +365,7 @@ window.IPO_DATA = {
     "nii": 7.22,
     "rii": 3.54,
     "gmp": 3.5,
-    "listing_gain": null,
+    "listing_gain": 3.78,
     "gain_3m": null,
     "scored": "2026-12-21",
     "notes": "Final day 2:30 PM (ipomarket; ipoplatform 1:10 PM QIB 7.0x looks stale vs NSE day-2 10.7x): 6.55x total, QIB 11.3x, NII 7.2x, retail 3.5x; GMP ~3.5% (₹27 ipomarket, ₹30 alphave & theipolist). Strength: QIB demand above 10x, ~13% net margin. Risk: FY26 revenue −64% (₹326→118 Cr) and PAT −70% (₹52→16 Cr), ~78x FY26 P/E vs Jupiter Wagons 49x / Kalyani Cast-Tech 41x, 67% OFS, ~21% capacity use, top-10 customers ~70%, small LMs (Cumulative Capital, Shannon). No red flags. Growth entered as 1-yr declines (FY24 not found); ROE, D/E, cash conversion, EV/EBITDA, post-issue promoter % estimated; anchors not found. Lists 24 Dec."
@@ -389,18 +389,18 @@ window.IPO_DATA = {
    {
     "ipo": "Sagar Defence Engineering",
     "close": "2026-12-24",
-    "decision": "PRE-OPEN – rescore on close day",
-    "signal": null,
-    "final": null,
-    "preopen": 38,
-    "qib": null,
-    "nii": null,
-    "rii": null,
-    "gmp": null,
+    "decision": "SKIP",
+    "signal": "WEAK",
+    "final": 30,
+    "preopen": 42,
+    "qib": 1.4,
+    "nii": 1.09,
+    "rii": 2.18,
+    "gmp": 0.5,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-17",
-    "notes": "Opens 22 Dec (chanakyanipothi, ipoji, ipowatch). ₹93–98, ₹3,409 Cr (₹1,200 Cr fresh for Nellore campus/Chakan machinery/R&D; ₹2,210 Cr OFS = 65%). Defence drones & marine systems; revenue ₹39.5→254.6 Cr, PAT −₹6.3→87.9 Cr FY24–26; ~246x FY26 post-issue P/E (~107x H1 FY27 annualised) vs Data Patterns 87x, MTAR 187x, Apollo Micro 145x; post-issue ROE ~5%; promoter 62%→36% post. Strong LMs (JM, IIFL, Kotak, UBS). Pre-open approximate (cash flow, peer margins/EV-EBITDA, anchors, sector momentum estimated; PAT growth 1-yr). GMP not yet quoted."
+    "scored": "2026-12-24",
+    "notes": "Final day 2:42 PM (ipo360; BusinessToday 1:55 PM 1.15x total, QIB 1.12x): 1.46x total, QIB 1.40x, NII 1.1x, retail 2.2x; GMP ~0.5% (₹1 alphave 2:15 PM, ₹0.5 theipolist, ₹0.1 ipo360; was ₹27–28 on 17 Dec). Strength: revenue ₹39.5→254.6 Cr, PAT −₹6.3→87.9 Cr FY24–26, 47% EBITDA margin, marquee anchors (₹1,508 Cr: Goldman, Fidelity, ADIA, HDFC Life, 11 domestic MFs), strong LMs. Risk: ~246x FY26 post-issue P/E (~106x H1 FY27 annualised) vs peer median ~105x, 65% OFS, receivables ~277 days, H1 FY27 operating cash flow −₹165 Cr. Red flags: CFO negative FY24 & FY26 (−8), Government of India 97% of FY26 revenue (−3), ₹75 Cr business bought from CMD's father in May 2026 (−3). PAT growth 1-yr; post-issue ROCE and EV/EBITDA premium estimated; promoter + group ~52% post (pre-open note said 36%). Lists 30 Dec."
    },
    {
     "ipo": "Transline Technologies",
@@ -421,34 +421,34 @@ window.IPO_DATA = {
    {
     "ipo": "Krishna Buildspace",
     "close": "2026-12-24",
-    "decision": "PRE-OPEN – rescore on close day",
-    "signal": null,
-    "final": null,
-    "preopen": 50,
-    "qib": null,
-    "nii": null,
-    "rii": null,
-    "gmp": null,
+    "decision": "SKIP",
+    "signal": "WEAK",
+    "final": 31.5,
+    "preopen": 40.5,
+    "qib": 1.01,
+    "nii": 5.21,
+    "rii": 4.82,
+    "gmp": 3.8,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-18",
-    "notes": "Opens 22 Dec (ipowatch, ipoji). ₹129–136, ₹134.6 Cr (₹122.4 Cr fresh, mostly working capital + ₹5 Cr equipment; ₹12.2 Cr OFS). Ahmedabad EPC contractor; revenue ₹172→256 Cr, PAT ₹11.3→25.1 Cr FY24–26; ROCE ~31% pre-issue; ~19x post-issue P/E; promoter ~71% post (est). Risk: largest customer 55.7% of H1 FY27 revenue (red flag −3 on close day), ~152-day working-capital cycle, PSU-linked work, LM Mefcom. Pre-open approximate (peer P/E & EV/EBITDA, cash flow, post-issue ROCE, sector momentum estimated; anchors unknown). GMP not yet quoted."
+    "scored": "2026-12-24",
+    "notes": "Final day 2:42 PM (ipo360; alphave 2:15 PM 3.20x): 3.81x total, QIB 1.01x, NII 5.2x, retail 4.8x; GMP ~3.8% (₹10 alphave 2:15 PM, ₹3.5 theipolist, ₹2 ipo360). QIB is only just above 1x. Strength: revenue ₹172→256 Cr, PAT ₹11.3→25.1 Cr FY24–26, 91% fresh, promoter 71% post, pre-issue ROCE ~31%. Risk: ~21x FY26 post-issue P/E vs small-EPC peers' median ~11.5x, no domestic MF or insurer among 4 anchors (₹40 Cr), small LM Mefcom. Red flags: CFO negative FY24 & FY26 (−8), largest customer 55.7% of H1 FY27 revenue (−3), related-party transactions ~26% of revenue (−3). CAGRs 2-yr; post-issue ROCE/D/E, net margin vs peers, EV/EBITDA premium estimated; working-capital use entered as Debt repayment (closest option, 2 points); sector momentum = Nifty Infrastructure. Lists 30 Dec."
    },
    {
     "ipo": "Supreet Chemicals",
     "close": "2026-12-24",
-    "decision": "PRE-OPEN – rescore on close day",
-    "signal": null,
-    "final": null,
-    "preopen": 63,
-    "qib": null,
-    "nii": null,
-    "rii": null,
-    "gmp": 0,
+    "decision": "AVOID – watch after listing",
+    "signal": "WEAK",
+    "final": 70.5,
+    "preopen": 61.5,
+    "qib": 8.86,
+    "nii": 73.19,
+    "rii": 11.55,
+    "gmp": 5.6,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-18",
-    "notes": "Opens 22 Dec (ipoguru, ipowatch). ₹134–142, ₹400 Cr, 100% fresh (₹272.5 Cr greenfield Facility 4, ₹65 Cr debt). Specialty chemicals; income ₹243→416 Cr, PAT ₹25.6→58.2 Cr FY24–26; RoE 22%, 14% PAT margin; ~13.9x post-issue P/E; D/E ~0.2 post. Risk: promoter falls to 52%, post-issue RoE ~8% until the plant ramps up. LM IIFL. Pre-open approximate (peer P/E & EV/EBITDA, cash flow, anchors, sector momentum estimated). GMP ₹0 (ipoguru)."
+    "scored": "2026-12-24",
+    "notes": "Final day 2:42 PM (ipo360; platformcapital same time 19.9x total, QIB 6.73x; alphave 2:15 PM QIB 3.42x): 24.0x total, QIB 8.86x and rising fast, NII 73x, retail 11.6x; GMP ~5.6% but trackers disagree (₹15 = 10.6% alphave 2:15 PM, ₹5 theipolist, ₹4 ipo360). If final QIB closes ≥10x AND GMP is really ≥10%, the sheet flips to APPLY – hold candidate (~74.5, GOOD); QIB alone does not flip it. Strength: ~24x FY26 post-issue P/E vs peer median ~38x (pre-open note's 13.9x was wrong), 14% net margin, 100% fresh for Facility 4, positive cash flow every year. Risk: FY26 PAT ₹58 Cr is only just above FY23's ₹56 Cr (FY24 was a trough), post-issue RoE ~7%, all plants in Vapi. No red flags ticked (promoter loans of ₹103 Cr in FY25 mostly repaid). Anchors ₹120 Cr: Ashoka WhiteOak, Kotak Life, Negen. CAGRs 2-yr from FY24 — on a 3-yr basis from FY23 the score is ~58.5, same decision; post-issue ROCE and EV/EBITDA discount estimated; sector momentum = Nifty Chemicals. Lists 30 Dec."
    },
    {
     "ipo": "Oswal Cables",
@@ -1982,7 +1982,7 @@ window.IPO_DATA = {
     "nii": 7.11,
     "rii": 0.47,
     "gmp": 1.5,
-    "listing_gain": null,
+    "listing_gain": -5,
     "gain_3m": null,
     "scored": "2026-12-21",
     "notes": "Final day 1:10 PM (ipoplatform; consistent with ipoguru 1:04 PM share counts): 2.52x total (far below 150x gate), QIB 41x, NII 7.1x, retail 0.47x; GMP ~1.5% (₹2.5 ipoguru, ₹1 alphave). Strength: PAT ₹7.4→14.1 Cr FY24–26, ~12x P/E vs peers ~20x, 100% fresh (₹49 Cr debt repayment, D/E ~0.2x post). Risk: revenue growth only ~9%, retail portion under-subscribed, LM Indorient, small MM Allwin. No red flags. CAGRs 2-yr; post-issue ROCE, cash conversion, mcap/sales, promoter % estimated; SME trend as of 17 Dec. Lists 24 Dec."
@@ -2041,19 +2041,19 @@ window.IPO_DATA = {
    {
     "ipo": "Maharaja Polyfab",
     "close": "2026-12-24",
-    "decision": "PRE-OPEN – rescore on close day",
-    "signal": null,
-    "final": null,
-    "preopen": 43.5,
-    "total": null,
-    "qib": null,
-    "nii": null,
-    "rii": null,
-    "gmp": null,
+    "decision": "SKIP – knock-out",
+    "signal": "AVOID",
+    "final": 32.5,
+    "preopen": 45,
+    "total": 1.21,
+    "qib": 0,
+    "nii": 0.72,
+    "rii": 1.69,
+    "gmp": 0,
     "listing_gain": null,
     "gain_3m": null,
-    "scored": "2026-12-18",
-    "notes": "BSE SME, opens 22 Dec (investorgain, ipowatch). Fixed price ₹84, ₹47.5 Cr (₹33.5 Cr fresh + MM ₹4.6 Cr; ₹9.4 Cr OFS): ₹22 Cr plant & machinery, ₹6.5 Cr debt. Packaging; income ₹18.6→56.4 Cr, PAT ₹0.8→10.7 Cr FY24–26; ROCE 31.5%; ~14.8x post-issue P/E; promoter 60% post. Risk: tiny base and very fast jump (FY26 revenue +139%), D/E 1.6x pre-issue, ~2.8x mcap/sales, new LM Smart Horizon, MM not named. Pre-open approximate (receivables, cash flow, peer valuation estimated; SME trend as of 17 Dec). GMP not yet quoted."
+    "scored": "2026-12-24",
+    "notes": "Final day 2:43 PM (ipo360; alphave 2:14 PM 1.28x): 1.21x total — knock-out, below 2x; no QIB portion (entered 0), NII 0.72x, individual 1.69x; GMP ₹0 (alphave, ipo360). Strength: income ₹18.6→56.4 Cr, PAT ₹0.8→10.7 Cr FY24–26, ~14.8x post-issue P/E vs peers' median ~24x, ₹22 Cr going into a new unit. Risk: operating cash flow negative in every period, debt ₹37 Cr with DSCR below 1, 94% of revenue from Odisha & Chhattisgarh. Red flags: total below 2x; receivables ₹1.2→15.3 Cr in FY26 (−4); CFO negative 3 of 3 yrs (−6); related-party transactions ~11% of FY26 revenue (−3). LM Smart Horizon (15 listed issues, mostly 0–13% listing gains), MM Shreni Shares. CAGRs 2-yr; post-issue ROCE/D/E and mcap/sales vs peers estimated; SME trend as of 18 Dec. Lists 30 Dec."
    },
    {
     "ipo": "Conceptia Technologies",
@@ -2071,6 +2071,23 @@ window.IPO_DATA = {
     "gain_3m": null,
     "scored": "2026-12-22",
     "notes": "NSE Emerge, opens 28 Dec (investorgain, chanakyanipothi, ipomarket). ₹77–81, ₹21.07 Cr, 100% fresh (₹9.9 Cr working capital, ₹6.5 Cr debt). Naval architecture/ship design, engineering software & staffing; income ₹68.8→63.4→92.3 Cr, PAT ₹3.1→1.8→6.0 Cr FY24–26; ROCE ~36% pre-issue; ~13x FY26 post-issue P/E (~18x Q1 annualised). Risk: promoter only ~40% post, CFO negative FY25 and Q1 FY27 (possible −6 red flag on close day), LM GYR Capital, MM Giriraj. Pre-open approximate (receivables, cash conversion, mcap/sales, post-issue ROCE estimated). GMP ₹0 (ipotrack). Lists 4 Jan."
+   },
+   {
+    "ipo": "Utazzo Services",
+    "close": "2026-12-30",
+    "decision": "PRE-OPEN – rescore on close day",
+    "signal": null,
+    "final": null,
+    "preopen": 39,
+    "total": null,
+    "qib": null,
+    "nii": null,
+    "rii": null,
+    "gmp": 0,
+    "listing_gain": null,
+    "gain_3m": null,
+    "scored": "2026-12-24",
+    "notes": "BSE SME, opens 28 Dec (zerodha, ipoguru, ipowatch). Fixed price ₹63, ₹17.49 Cr (27.76 lakh shares; some sites still show 33 lakh), 100% fresh (₹11 Cr working capital, ₹0.5 Cr tech platform, ₹2.6 Cr GCP). B2B travel services; income ₹19.6→20.2→22.3 Cr, PAT ₹2.35→0.97→4.22 Cr FY24–26; ROCE 48.8% pre-issue; ~15.6x post-issue P/E vs travel peers' average ~18x; promoter 67% post; D/E 0.17. Risk: slow growth (~7%), volatile margins, operating cash flow negative FY25 & FY26 (likely −6 red flag on close day), receivables ~146 days (Dec 2025), tiny issue, no QIB portion (the sheet treats QIB 0 as a knock-out). LM Horizon Management (14 of 29 listed up), market maker not found. Pre-open approximate (CAGRs 2-yr; post-issue ROCE, receivable days, cash conversion, mcap/sales estimated). GMP ₹0 (ipogmpradar only). Lists 4 Jan."
    }
   ],
   "backtest": [
