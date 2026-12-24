@@ -1,5 +1,5 @@
 window.IPO_DATA = {
- "updated": "24 Dec 2026, 3:04 PM IST",
+ "updated": "24 Dec 2026, 3:05 PM IST",
  "mainboard": {
   "tracker": [
    {
@@ -439,16 +439,16 @@ window.IPO_DATA = {
     "close": "2026-12-24",
     "decision": "AVOID – watch after listing",
     "signal": "WEAK",
-    "final": 70.5,
+    "final": 72.5,
     "preopen": 61.5,
-    "qib": 8.86,
-    "nii": 73.19,
-    "rii": 11.55,
-    "gmp": 5.6,
+    "qib": 11.56,
+    "nii": 90.26,
+    "rii": 12.74,
+    "gmp": 5.5,
     "listing_gain": null,
     "gain_3m": null,
     "scored": "2026-12-24",
-    "notes": "Final day 2:42 PM (ipo360; platformcapital same time 19.9x total, QIB 6.73x; alphave 2:15 PM QIB 3.42x): 24.0x total, QIB 8.86x and rising fast, NII 73x, retail 11.6x; GMP ~5.6% but trackers disagree (₹15 = 10.6% alphave 2:15 PM, ₹5 theipolist, ₹4 ipo360). If final QIB closes ≥10x AND GMP is really ≥10%, the sheet flips to APPLY – hold candidate (~74.5, GOOD); QIB alone does not flip it. Strength: ~24x FY26 post-issue P/E vs peer median ~38x (pre-open note's 13.9x was wrong), 14% net margin, 100% fresh for Facility 4, positive cash flow every year. Risk: FY26 PAT ₹58 Cr is only just above FY23's ₹56 Cr (FY24 was a trough), post-issue RoE ~7%, all plants in Vapi. No red flags ticked (promoter loans of ₹103 Cr in FY25 mostly repaid). Anchors ₹120 Cr: Ashoka WhiteOak, Kotak Life, Negen. CAGRs 2-yr from FY24 — on a 3-yr basis from FY23 the score is ~58.5, same decision; post-issue ROCE and EV/EBITDA discount estimated; sector momentum = Nifty Chemicals. Lists 30 Dec."
+    "notes": "Final day 3:00 PM (ipo360, one source; platformcapital 2:42 PM 19.9x total, QIB 6.73x): 29.0x total, QIB 11.56x (8.86x at 2:42 PM, still rising), NII 90x, retail 12.7x. QIB passes the 10x gate but GMP fails the 10% gate: ~5.5% (₹4 ipo360, ₹5 theipolist, ₹7 platformcapital, ₹15 alphave = 10.6%, looks unchanged since 22–23 Dec). Flips to APPLY – hold candidate (GOOD, 74.5) if GMP is really ≥10%, or to APPLY – long-term only at a final score of 75+ (e.g. QIB ≥20x with NII ≥100x). Strength: ~24x FY26 post-issue P/E vs peer median ~38x (pre-open note's 13.9x was wrong), 14% net margin, 100% fresh for Facility 4, positive cash flow every year. Risk: FY26 PAT ₹58 Cr is only just above FY23's ₹56 Cr (FY24 was a trough), post-issue RoE ~7%, all plants in Vapi. No red flags ticked (promoter loans of ₹103 Cr in FY25 mostly repaid). Anchors ₹120 Cr: Ashoka WhiteOak, Kotak Life, Negen. CAGRs 2-yr from FY24 — on a 3-yr basis from FY23 the score is ~60.5; post-issue ROCE and EV/EBITDA discount estimated; sector momentum = Nifty Chemicals. Lists 30 Dec."
    },
    {
     "ipo": "Oswal Cables",
