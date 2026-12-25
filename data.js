@@ -1,5 +1,5 @@
 window.IPO_DATA = {
- "updated": "24 Dec 2026, 3:05 PM IST",
+ "updated": "25 Dec 2026, 2:49 PM IST",
  "mainboard": {
   "tracker": [
    {
